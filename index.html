@@ -385,7 +385,7 @@ function render(){const q=Q[i];$('fill').style.width=(i/Q.length*100)+'%';$('cou
 function choose(j){const q=Q[i];if(ans[i]!=null)return;ans[i]=j;const ok=j===q.a;
   [...$('opts').children].forEach((b,k)=>{b.disabled=true;if(k===q.a)b.classList.add('ok');else if(k===j)b.classList.add('bad');else b.classList.add('dim')});
   const fb=$('fb');fb.className='fb '+(ok?'ok':'bad');
-  fb.innerHTML='<strong>'+(ok?['Giỏi quá!','Chính xác!','Đúng rồi!','Tuyệt vời!'][Math.floor(Math.random()*4)]:'Chưa đúng rồi. Đáp án: '+esc(q.o[q.a]))+'</strong>'+esc(q.ex||'');
+  fb.innerHTML='<strong>'+(ok?['Đúng rồi, bạn quá giỏi!','Chính xác!','Tuyệt vời!','Hay quá!','Giỏi lắm, tiếp tục nhé!','Xuất sắc!'][Math.floor(Math.random()*4)]:pick(['Uh oh, chưa đúng rồi!','Suýt nữa thôi!','Không sao, lần sau sẽ đúng!'])+' Đáp án: '+esc(q.o[q.a]))+'</strong>'+esc(q.ex||'');
   $('nextBtn').textContent=i+1<Q.length?'Câu tiếp →':'Xem kết quả';$('nextWrap').classList.remove('hide');$('nextBtn').focus({preventScroll:true});
   $('fill').style.width=((i+1)/Q.length*100)+'%'}
 $('opts').addEventListener('click',e=>{const b=e.target.closest('.opt');if(b)choose(+b.dataset.i)});
@@ -430,7 +430,8 @@ const norm=t=>String(t).toLowerCase().replace(/[’‘`]/g,"'").replace(/\b(\d{1
   .replace(/'m\b/g,' am').replace(/'re\b/g,' are').replace(/'s\b/g,' is').replace(/n't\b/g,' not').replace(/'ll\b/g,' will').replace(/[^a-z ]+/g,' ').replace(/\s+/g,' ').trim();
 function judge(target,alts){const tw=norm(target).split(' ').filter(Boolean);let best=0,heard=alts[0]||'';
   for(const a of alts){const pool=norm(a).split(' ');let hit=0;for(const w of tw){const k=pool.indexOf(w);if(k>=0){hit++;pool.splice(k,1)}}const sc=tw.length?hit/tw.length:0;if(sc>best){best=sc;heard=a}}
-  return {ok:tw.length<=3?best===1:best>=.8,score:best,heard}}
+  const ok=tw.length<=3?best===1:best>=.8,T=norm(target),H=norm(heard),sim=T.length?1-lev(T,H)/Math.max(T.length,H.length):0;
+  return {ok,near:!ok&&(best>=.5||sim>=.6),score:best,heard}}
 let rec=null;
 function listen(target,onDone,onState){if(!canMic)return;try{speechSynthesis.cancel()}catch(e){}if(rec){try{rec.abort()}catch(e){}}
   const r=new SR();rec=r;r.lang='en-US';r.interimResults=true;r.maxAlternatives=5;r.continuous=false;let alts=[],done=false;
@@ -439,7 +440,12 @@ function listen(target,onDone,onState){if(!canMic)return;try{speechSynthesis.can
   r.onend=()=>{if(rec===r)rec=null;if(!done){done=true;onDone(alts.length?judge(target,alts):{err:'no-speech'})}};
   try{r.start();onState('listening')}catch(e){done=true;onDone({err:'start'})}}
 const ERR={'not-allowed':'Chưa được phép dùng micro. Bấm biểu tượng ổ khóa cạnh thanh địa chỉ, cho phép Micro rồi thử lại.','service-not-allowed':'Trình duyệt này không cho nhận giọng nói. Hãy dùng Chrome hoặc Edge.','no-speech':'Chưa nghe thấy gì. Bấm 🎤 rồi đọc to, rõ hơn nhé.','audio-capture':'Không tìm thấy micro trên thiết bị.','network':'Cần có mạng để nhận giọng nói.','aborted':'','start':'Chưa bật được micro, thử bấm lại nhé.'};
-function micMsg(r){if(r.err)return ERR[r.err]??('Lỗi micro: '+r.err);return r.ok?'✅ Đúng rồi! Máy nghe được: “'+r.heard+'”':'🔁 Máy nghe thành: “'+(r.heard||'…')+'”. Nghe mẫu rồi thử lại nhé.'}
+function lev(a,b){const d=[...Array(b.length+1).keys()];for(let i=1;i<=a.length;i++){let p=d[0];d[0]=i;for(let j=1;j<=b.length;j++){const t=d[j];d[j]=Math.min(d[j]+1,d[j-1]+1,p+(a[i-1]===b[j-1]?0:1));p=t}}return d[b.length]}
+const pick=a=>a[Math.floor(Math.random()*a.length)];
+function micMsg(r){if(r.err)return ERR[r.err]??('Lỗi micro: '+r.err);
+  if(r.ok)return pick(['🎉 Đúng rồi, bạn quá giỏi!','🌟 Tuyệt vời, bạn đọc chuẩn lắm!','👏 Hay quá, đúng rồi!','💯 Xuất sắc, bạn giỏi quá!','🏆 Đỉnh quá, phát âm rất rõ!','😍 Nghe hay như người bản xứ luôn!','🚀 Giỏi lắm, tiếp tục nhé!','⭐ Chính xác, bạn tiến bộ nhanh quá!']);
+  const h=r.heard?' (máy nghe: “'+r.heard+'”)':'';
+  return (r.near?pick(['😮 Uh oh, gần đúng rồi, hãy đọc lại nhé!','🤏 Sắp đúng rồi, thử thêm lần nữa nào!','💪 Gần lắm rồi, đọc chậm và rõ hơn nhé!','😊 Suýt nữa thôi, bạn làm được mà!']):pick(['🙂 Chưa đúng rồi, nghe mẫu rồi đọc lại nhé!','🌱 Không sao đâu, nghe kỹ rồi thử lại nha!','🎧 Nghe mẫu thêm một lần rồi đọc theo nhé!','💖 Cố lên, sai là để học mà!']))+h}
 function micOn(btn,box,target,after){btn.classList.add('rec');box.textContent='Đang nghe… con đọc đi';box.className='res';
   listen(target,r=>{btn.classList.remove('rec');box.textContent=micMsg(r);box.className='res '+(r.err?'':r.ok?'good':'bad');if(!r.err&&!r.ok)setTimeout(()=>say(target,true),500);after&&after(r)},
     (s,t)=>{if(s==='heard'&&t)box.textContent='Đang nghe… “'+t+'”'})}
