@@ -444,7 +444,7 @@ function lev(a,b){const d=[...Array(b.length+1).keys()];for(let i=1;i<=a.length;
 const pick=a=>a[Math.floor(Math.random()*a.length)];
 function micMsg(r){if(r.err)return ERR[r.err]??('Lỗi micro: '+r.err);
   if(r.ok)return pick(['🎉 Đúng rồi, bạn quá giỏi!','🌟 Tuyệt vời, bạn đọc chuẩn lắm!','👏 Hay quá, đúng rồi!','💯 Xuất sắc, bạn giỏi quá!','🏆 Đỉnh quá, phát âm rất rõ!','😍 Nghe hay như người bản xứ luôn!','🚀 Giỏi lắm, tiếp tục nhé!','⭐ Chính xác, bạn tiến bộ nhanh quá!']);
-  const h=r.heard?' (máy nghe: “'+r.heard+'”)':'';
+  const h=r.heard?' (đã nghe: “'+r.heard+'”)':'';
   return (r.near?pick(['😮 Uh oh, gần đúng rồi, hãy đọc lại nhé!','🤏 Sắp đúng rồi, thử thêm lần nữa nào!','💪 Gần lắm rồi, đọc chậm và rõ hơn nhé!','😊 Suýt nữa thôi, bạn làm được mà!']):pick(['🙂 Chưa đúng rồi, nghe mẫu rồi đọc lại nhé!','🌱 Không sao đâu, nghe kỹ rồi thử lại nha!','🎧 Nghe mẫu thêm một lần rồi đọc theo nhé!','💖 Cố lên, sai là để học mà!']))+h}
 function micOn(btn,box,target,after){btn.classList.add('rec');box.textContent='Đang nghe… con đọc đi';box.className='res';
   listen(target,r=>{btn.classList.remove('rec');box.textContent=micMsg(r);box.className='res '+(r.err?'':r.ok?'good':'bad');if(!r.err&&!r.ok)setTimeout(()=>say(target,true),500);after&&after(r)},
