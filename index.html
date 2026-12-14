@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Trắc nghiệm Tiếng Anh lớp 3 – HK1</title>
-<meta name="claude:search" content="Ứng dụng làm bài trắc nghiệm ôn tập Tiếng Anh lớp 3 học kỳ 1, từ Unit 0 đến Unit 10 và các bài tập đề cương. Có phần học từ vựng với phiên âm IPA, nút nghe đọc thường và chậm, thẻ lật, bảng chữ cái và mẫu câu. Phần trắc nghiệm cho chọn unit, số câu, rồi trả lời câu hỏi bốn lựa chọn về từ vựng, mẫu câu, tìm từ khác loại, sắp xếp chữ cái, nghe và chọn, đúng/sai. Có thể thêm bộ đề mới bằng cách tải file Word, PDF hoặc ảnh chụp đề để app tự soạn câu hỏi. Giao diện giống trang vở ô li với đáp án hiện ngay, nghe phát âm và chấm điểm cuối bài. Còn gọi là quiz, đề ôn tập, bài kiểm tra tiếng Anh tiểu học.">
+<meta name="claude:search" content="Ứng dụng làm bài trắc nghiệm ôn tập Tiếng Anh lớp 3 học kỳ 1, từ Unit 0 đến Unit 10 và các bài tập đề cương. Có phần học từ vựng với phiên âm IPA, nút nghe đọc thường và chậm, thẻ lật, bảng chữ cái và mẫu câu. Phần trắc nghiệm cho chọn unit, số câu, rồi trả lời câu hỏi bốn lựa chọn về từ vựng, mẫu câu, tìm từ khác loại, sắp xếp chữ cái, nghe và chọn, đúng/sai. Trên Chrome hoặc Edge có chế độ luyện đọc: học sinh đọc vào micro và app cho biết đọc đúng từ hay chưa. Có thể thêm bộ đề mới bằng cách tải file Word, PDF hoặc ảnh chụp đề để app tự soạn câu hỏi. Giao diện giống trang vở ô li với đáp án hiện ngay, nghe phát âm và chấm điểm cuối bài. Còn gọi là quiz, đề ôn tập, bài kiểm tra tiếng Anh tiểu học.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;800&display=swap&subset=vietnamese" rel="stylesheet">
 <style>
@@ -123,6 +123,14 @@ h3.sec{font:800 22px "Baloo 2",sans-serif;margin:24px 0 10px}
   <div class="ctx status hide" id="impStatus"></div>
   <div class="pv" id="impPreview"></div>
 </section>
+<style>
+.res{font-size:15px;color:var(--mute);margin:6px 0 0;min-height:1.4em}
+.res.good{color:var(--ok);font-weight:800}.res.bad{color:var(--bad);font-weight:700}
+.mini button.rec,.btn.rec{background:var(--bad)!important;color:#fff!important;box-shadow:none!important;animation:pulse 1s infinite}
+@keyframes pulse{50%{opacity:.6}}
+.micbig{background:var(--margin);display:inline-flex;align-items:center;gap:8px}
+.mini button{display:inline-flex;align-items:center;justify-content:center;gap:4px}
+</style>
 <div class="tabs" role="tablist">
   <button class="tab" role="tab" id="tabLearn" aria-selected="true">Học & luyện phát âm</button>
   <button class="tab" role="tab" id="tabQuiz" aria-selected="false">Làm trắc nghiệm</button>
@@ -134,6 +142,7 @@ h3.sec{font:800 22px "Baloo 2",sans-serif;margin:24px 0 10px}
   <div class="lrow">
     <button class="chip" id="mList" aria-pressed="true">Danh sách</button>
     <button class="chip" id="mFlash" aria-pressed="false">Thẻ lật</button>
+    <button class="chip" id="mRead" aria-pressed="false">Luyện đọc</button>
     <span class="sp"></span>
     <button class="chip" id="slowBtn" aria-pressed="false">Đọc chậm</button>
   </div>
@@ -389,29 +398,75 @@ $('sayBtn').onclick=()=>say(Q[i].say);
 let lu=0,lmode='list',fi=0,flip=false,deck=[];
 const spk='<svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 9h4l5-4v14l-5-4H4z"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>';
 function drawLearn(){$('lUnits').innerHTML=U.map((u,k)=>'<button class="chip" data-l="'+k+'" aria-pressed="'+(k===lu)+'">'+esc(u.n+(u.t?': '+u.t:''))+'</button>').join('');
-  $('mList').setAttribute('aria-pressed',lmode==='list');$('mFlash').setAttribute('aria-pressed',lmode==='flash');$('slowBtn').setAttribute('aria-pressed',slow);
+  $('mList').setAttribute('aria-pressed',lmode==='list');$('mFlash').setAttribute('aria-pressed',lmode==='flash');$('mRead').setAttribute('aria-pressed',lmode==='read');$('slowBtn').setAttribute('aria-pressed',slow);
   const u=U[lu];let h='';
   if(lmode==='list'){
-    h+='<h3 class="sec" style="margin-top:0">Từ vựng ('+u.v.length+' từ)</h3><div class="grid">'+u.v.map((w,k)=>'<div class="card" data-w="'+k+'"><span class="w">'+esc(w[0])+'</span><span class="ipa">'+esc(IPA[w[0]]||'')+'</span><span class="m">'+esc(w[1])+'</span><div class="mini"><button data-s="'+esc(w[0])+'" aria-label="Nghe '+esc(w[0])+'">'+spk+'</button><button data-s="'+esc(w[0])+'" data-slow="1">Chậm</button></div></div>').join('')+'</div>';
+    h+='<h3 class="sec" style="margin-top:0">Từ vựng ('+u.v.length+' từ)</h3><div class="grid">'+u.v.map((w,k)=>'<div class="card" data-w="'+k+'"><span class="w">'+esc(w[0])+'</span><span class="ipa">'+esc(IPA[w[0]]||'')+'</span><span class="m">'+esc(w[1])+'</span><div class="mini"><button data-s="'+esc(w[0])+'" aria-label="Nghe '+esc(w[0])+'">'+spk+'</button><button data-s="'+esc(w[0])+'" data-slow="1">Chậm</button>'+(canMic?'<button data-mic="'+esc(w[0])+'" aria-label="Đọc thử">'+mic+'</button>':'')+'</div><span class="res"></span></div>').join('')+'</div>';
     if(/alphabet|chữ cái/i.test(u.n+' '+u.t))h+='<h3 class="sec">Bảng chữ cái</h3><div class="abc">'+ABC.map(a=>'<button data-s="'+a[0]+'" aria-label="Chữ '+a[0]+'"><b>'+a[0]+a[0].toLowerCase()+'</b><span class="ipa">/'+esc(a[1])+'/</span></button>').join('')+'</div>';
-    if((ST[lu]||[]).length)h+='<h3 class="sec">Mẫu câu</h3><ul class="sents">'+(ST[lu]||[]).map(s=>'<li><div class="t"><div class="e">'+esc(s[0])+'</div><div class="v">'+esc(s[1])+'</div></div><div class="mini" style="margin:0"><button data-s="'+esc(s[0])+'" aria-label="Nghe câu">'+spk+'</button><button data-s="'+esc(s[0])+'" data-slow="1">Chậm</button></div></li>').join('')+'</ul>';
+    if((ST[lu]||[]).length)h+='<h3 class="sec">Mẫu câu</h3><ul class="sents">'+(ST[lu]||[]).map(s=>'<li style="flex-wrap:wrap"><div class="t"><div class="e">'+esc(s[0])+'</div><div class="v">'+esc(s[1])+'</div></div><div class="mini" style="margin:0"><button data-s="'+esc(s[0])+'" aria-label="Nghe câu">'+spk+'</button><button data-s="'+esc(s[0])+'" data-slow="1">Chậm</button>'+(canMic?'<button data-mic="'+esc(s[0])+'" aria-label="Đọc thử">'+mic+'</button>':'')+'</div><span class="res" style="flex-basis:100%"></span></li>').join('')+'</ul>';
+  }else if(lmode==='read'){h=rdHTML()
   }else{
     if(!deck.length)deck=u.v.slice();const w=deck[fi];
     h='<div class="flash"><span class="count">Thẻ '+(fi+1)+'/'+deck.length+'</span><button class="fcard" id="fcard"><span class="w">'+esc(w[0])+'</span><span class="ipa">'+esc(IPA[w[0]]||'')+'</span>'+(flip?'<span class="m">'+esc(w[1])+'</span>':'<span class="hint">Chạm để xem nghĩa</span>')+'</button>'+
       '<div class="fnav"><button class="btn ghost" id="fPrev">← Trước</button><button class="btn" id="fSay">'+spk+' Nghe</button><button class="btn ghost" id="fNext">Sau →</button></div>'+
-      '<div class="fnav"><button class="chip" id="fShuf">Trộn thẻ</button></div></div>'}
-  $('lBody').innerHTML=h;
+      (canMic?'<p class="res" id="fRes" aria-live="polite"></p>':'')+'<div class="fnav">'+(canMic?'<button class="btn micbig" id="fMic">'+mic+' Đọc thử</button>':'')+'<button class="chip" id="fShuf">Trộn thẻ</button></div></div>'}
+  $('lBody').innerHTML=h;if(lmode==='read')rdBind();if($('fMic'))$('fMic').onclick=()=>micOn($('fMic'),$('fRes'),deck[fi][0]);
   if(lmode==='flash'){const w=()=>deck[fi][0];$('fcard').onclick=()=>{flip=!flip;drawLearn();if(flip)say(w())};$('fSay').onclick=()=>say(w());
     $('fPrev').onclick=()=>{fi=(fi-1+deck.length)%deck.length;flip=false;drawLearn();say(w())};$('fNext').onclick=()=>{fi=(fi+1)%deck.length;flip=false;drawLearn();say(w())};
     $('fShuf').onclick=()=>{deck=shuf(deck);fi=0;flip=false;drawLearn()}}}
 $('lUnits').addEventListener('click',e=>{const b=e.target.closest('[data-l]');if(!b)return;lu=+b.dataset.l;deck=[];fi=0;flip=false;drawLearn()});
-$('lBody').addEventListener('click',e=>{const b=e.target.closest('[data-s]');if(b){e.stopPropagation();say(b.dataset.s,!!b.dataset.slow);return}
+$('lBody').addEventListener('click',e=>{const m=e.target.closest('[data-mic]');if(m){e.stopPropagation();micOn(m,m.closest('.card,li').querySelector('.res'),m.dataset.mic);return}const b=e.target.closest('[data-s]');if(b){e.stopPropagation();say(b.dataset.s,!!b.dataset.slow);return}
   const c=e.target.closest('.card');if(c){say(U[lu].v[+c.dataset.w][0]);document.querySelectorAll('.card.on').forEach(x=>x.classList.remove('on'));c.classList.add('on')}});
 $('mList').onclick=()=>{lmode='list';drawLearn()};$('mFlash').onclick=()=>{lmode='flash';deck=[];fi=0;flip=false;drawLearn()};
 $('slowBtn').onclick=()=>{slow=!slow;drawLearn()};
 $('lQuiz').onclick=()=>{sel=new Set(['u'+lu]);save();tab('quiz');newQuiz()};
 function tab(t){$('tabLearn').setAttribute('aria-selected',t==='learn');$('tabQuiz').setAttribute('aria-selected',t!=='learn');if(t==='learn'){drawLearn();show('learn')}else{drawChips();show('setup')}}
 $('tabLearn').onclick=()=>tab('learn');$('tabQuiz').onclick=()=>tab('quiz');
+/* luyện đọc (nhận giọng nói của trình duyệt) */
+const SR=window.SpeechRecognition||window.webkitSpeechRecognition;const canMic=!window.claude&&!!SR;
+const mic='<svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3" fill="currentColor"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>';
+const NUM=['zero','one','two','three','four','five','six','seven','eight','nine','ten','eleven','twelve','thirteen','fourteen','fifteen','sixteen','seventeen','eighteen','nineteen','twenty'];
+const norm=t=>String(t).toLowerCase().replace(/[’‘`]/g,"'").replace(/\b(\d{1,2})\b/g,(m,d)=>NUM[+d]||m).replace(/\bmister\b/g,'mr').replace(/\b(miss|mizz)\b/g,'ms')
+  .replace(/'m\b/g,' am').replace(/'re\b/g,' are').replace(/'s\b/g,' is').replace(/n't\b/g,' not').replace(/'ll\b/g,' will').replace(/[^a-z ]+/g,' ').replace(/\s+/g,' ').trim();
+function judge(target,alts){const tw=norm(target).split(' ').filter(Boolean);let best=0,heard=alts[0]||'';
+  for(const a of alts){const pool=norm(a).split(' ');let hit=0;for(const w of tw){const k=pool.indexOf(w);if(k>=0){hit++;pool.splice(k,1)}}const sc=tw.length?hit/tw.length:0;if(sc>best){best=sc;heard=a}}
+  return {ok:tw.length<=3?best===1:best>=.8,score:best,heard}}
+let rec=null;
+function listen(target,onDone,onState){if(!canMic)return;try{speechSynthesis.cancel()}catch(e){}if(rec){try{rec.abort()}catch(e){}}
+  const r=new SR();rec=r;r.lang='en-US';r.interimResults=true;r.maxAlternatives=5;r.continuous=false;let alts=[],done=false;
+  r.onresult=e=>{const res=e.results[e.results.length-1];alts=[...res].map(x=>x.transcript);onState('heard',alts[0]);if(res.isFinal&&!done){done=true;onDone(judge(target,alts))}};
+  r.onerror=e=>{if(!done){done=true;onDone({err:e.error})}};
+  r.onend=()=>{if(rec===r)rec=null;if(!done){done=true;onDone(alts.length?judge(target,alts):{err:'no-speech'})}};
+  try{r.start();onState('listening')}catch(e){done=true;onDone({err:'start'})}}
+const ERR={'not-allowed':'Chưa được phép dùng micro. Bấm biểu tượng ổ khóa cạnh thanh địa chỉ, cho phép Micro rồi thử lại.','service-not-allowed':'Trình duyệt này không cho nhận giọng nói. Hãy dùng Chrome hoặc Edge.','no-speech':'Chưa nghe thấy gì. Bấm 🎤 rồi đọc to, rõ hơn nhé.','audio-capture':'Không tìm thấy micro trên thiết bị.','network':'Cần có mạng để nhận giọng nói.','aborted':'','start':'Chưa bật được micro, thử bấm lại nhé.'};
+function micMsg(r){if(r.err)return ERR[r.err]??('Lỗi micro: '+r.err);return r.ok?'✅ Đúng rồi! Máy nghe được: “'+r.heard+'”':'🔁 Máy nghe thành: “'+(r.heard||'…')+'”. Nghe mẫu rồi thử lại nhé.'}
+function micOn(btn,box,target,after){btn.classList.add('rec');box.textContent='Đang nghe… con đọc đi';box.className='res';
+  listen(target,r=>{btn.classList.remove('rec');box.textContent=micMsg(r);box.className='res '+(r.err?'':r.ok?'good':'bad');if(!r.err&&!r.ok)setTimeout(()=>say(target,true),500);after&&after(r)},
+    (s,t)=>{if(s==='heard'&&t)box.textContent='Đang nghe… “'+t+'”'})}
+let rd=null;
+function rdNew(items){rd={u:lu,items,i:0,tries:0,res:[]}}
+function rdItems(){const u=U[lu];return [...u.v.map(w=>({t:w[0],ipa:IPA[w[0]]||'',vi:w[1]})),...(ST[lu]||[]).map(s=>({t:s[0],ipa:'',vi:s[1]}))]}
+function rdHTML(){if(!rd||rd.u!==lu)rdNew(rdItems());const n=rd.items.length;
+  if(rd.i>=n){const ok=rd.res.filter(Boolean).length,bad=rd.items.filter((_,k)=>!rd.res[k]);
+    return '<div class="flash"><span class="count">Kết quả luyện đọc</span><div class="fcard" style="min-height:0"><span class="w">'+ok+'/'+n+'</span><span class="m" style="'+(ok>=n*.7?'':'color:var(--bad)')+'">'+(ok===n?'Đọc đúng hết, giỏi quá!':ok>=n*.7?'Rất tốt! Luyện thêm vài từ nữa nhé.':'Cố lên! Nghe mẫu rồi đọc lại nhé.')+'</span></div>'+
+      (bad.length?'<ul class="sents" style="width:min(100%,440px)">'+bad.map(it=>'<li><div class="t"><div class="e">'+esc(it.t)+'</div><div class="v">'+esc(it.ipa?it.ipa+' · '+it.vi:it.vi)+'</div></div><div class="mini" style="margin:0"><button data-s="'+esc(it.t)+'" aria-label="Nghe">'+spk+'</button><button data-s="'+esc(it.t)+'" data-slow="1">Chậm</button></div></li>').join('')+'</ul>':'')+
+      '<div class="fnav">'+(bad.length?'<button class="btn" id="rdBad">Luyện lại từ chưa đúng</button>':'')+'<button class="btn ghost" id="rdAll">Luyện lại từ đầu</button></div></div>'}
+  const it=rd.items[rd.i];
+  return '<div class="flash"><span class="count">Đọc '+(rd.i+1)+'/'+n+' · lần thử '+(rd.tries+1)+'/3</span><div class="fcard" style="cursor:default"><span class="w" style="'+(it.t.length>18?'font-size:clamp(26px,6vw,36px)':'')+'">'+esc(it.t)+'</span>'+(it.ipa?'<span class="ipa">'+esc(it.ipa)+'</span>':'')+'<span class="hint">'+esc(it.vi)+'</span></div>'+
+    '<p class="res" id="rdMsg" aria-live="polite">Bấm “Đọc” rồi đọc to từ trên.</p>'+
+    '<div class="fnav"><button class="btn ghost" id="rdSay">'+spk+' Nghe mẫu</button><button class="btn micbig" id="rdMic">'+mic+' Đọc</button><button class="btn ghost" id="rdSkip">Bỏ qua</button></div></div>'}
+function rdBind(){const nx=()=>{rd.i++;rd.tries=0;drawLearn()};
+  if($('rdBad'))$('rdBad').onclick=()=>{rdNew(rd.items.filter((_,k)=>!rd.res[k]));drawLearn()};
+  if($('rdAll'))$('rdAll').onclick=()=>{rdNew(rdItems());drawLearn()};
+  if(!$('rdMic'))return;const it=rd.items[rd.i];
+  $('rdSay').onclick=()=>say(it.t);$('rdSkip').onclick=()=>{rd.res[rd.i]=0;nx()};
+  $('rdMic').onclick=()=>micOn($('rdMic'),$('rdMsg'),it.t,r=>{if(r.err)return;const cur=rd.i;
+    if(r.ok){rd.res[cur]=1;setTimeout(()=>{if(rd.i===cur&&lmode==='read')nx()},1300)}
+    else{rd.tries++;if(rd.tries>=3){rd.res[cur]=0;$('rdMsg').textContent+=' Sang từ tiếp nhé.';setTimeout(()=>{if(rd.i===cur&&lmode==='read')nx()},2600)}
+      else $('rdMic').closest('.flash').querySelector('.count').textContent='Đọc '+(cur+1)+'/'+rd.items.length+' · lần thử '+(rd.tries+1)+'/3'}})}
+$('mRead').onclick=()=>{lmode='read';rd=null;drawLearn()};
+if(!canMic)$('mRead').classList.add('hide');
+
 if(!canSay)$('lNote').textContent='Thiết bị này chưa hỗ trợ đọc tiếng Anh; vẫn xem được phiên âm IPA.';
 /* result */
 let wrong=[];
