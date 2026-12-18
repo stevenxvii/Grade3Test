@@ -1,0 +1,2916 @@
+{
+ "title": "Lớp 6 – HK1",
+ "exLabel": "Đề cương ôn tập HK1",
+ "units": [
+  {
+   "n": "Unit 4",
+   "t": "My neighbourhood",
+   "v": [
+    [
+     "neighbourhood",
+     "khu phố, khu dân cư",
+     "",
+     "/ˈneɪbəhʊd/"
+    ],
+    [
+     "convenient",
+     "thuận tiện",
+     "",
+     "/kənˈviːniənt/"
+    ],
+    [
+     "peaceful",
+     "yên bình",
+     "",
+     "/ˈpiːsfl/"
+    ],
+    [
+     "crowded",
+     "đông đúc",
+     "",
+     "/ˈkraʊdɪd/"
+    ],
+    [
+     "noisy",
+     "ồn ào",
+     "",
+     "/ˈnɔɪzi/"
+    ],
+    [
+     "quiet",
+     "yên tĩnh",
+     "",
+     "/ˈkwaɪət/"
+    ],
+    [
+     "modern",
+     "hiện đại",
+     "",
+     "/ˈmɒdn/"
+    ],
+    [
+     "boring",
+     "nhàm chán",
+     "",
+     "/ˈbɔːrɪŋ/"
+    ],
+    [
+     "friendly",
+     "thân thiện",
+     "",
+     "/ˈfrendli/"
+    ],
+    [
+     "railway station",
+     "ga tàu hỏa",
+     "city",
+     "/ˈreɪlweɪ ˌsteɪʃn/"
+    ],
+    [
+     "cathedral",
+     "nhà thờ lớn",
+     "city",
+     "/kəˈθiːdrəl/"
+    ],
+    [
+     "art gallery",
+     "phòng trưng bày tranh",
+     "city",
+     "/ˈɑːt ˌɡæləri/"
+    ],
+    [
+     "square",
+     "quảng trường",
+     "city",
+     "/skweə(r)/"
+    ],
+    [
+     "temple",
+     "đền, chùa",
+     "city",
+     "/ˈtempl/"
+    ],
+    [
+     "post office",
+     "bưu điện",
+     "city",
+     "/ˈpəʊst ˌɒfɪs/"
+    ],
+    [
+     "suburb",
+     "vùng ngoại ô",
+     "",
+     "/ˈsʌbɜːb/"
+    ],
+    [
+     "turning",
+     "chỗ rẽ",
+     "",
+     "/ˈtɜːnɪŋ/"
+    ]
+   ],
+   "s": [
+    [
+     "Life in the city is ___ than life in the countryside.",
+     "noisier",
+     "noisy",
+     "more noisy",
+     "noisiest",
+     "Tính từ ngắn tận cùng -y: noisy → noisier than."
+    ],
+    [
+     "My neighbourhood is ___ than yours.",
+     "more peaceful",
+     "peacefuler",
+     "peaceful",
+     "most peaceful",
+     "Tính từ dài: more + tính từ + than."
+    ],
+    [
+     "Excuse me, can you tell me the way to the post office?",
+     "Go straight and turn left. It's on your right.",
+     "Yes, I can't.",
+     "It's very noisy.",
+     "No, thank you.",
+     "Hỏi đường thì trả lời bằng cách chỉ đường: go straight, turn left/right."
+    ],
+    [
+     "Take the second ___ on the left.",
+     "turning",
+     "turn",
+     "turned",
+     "turns",
+     "the second turning = chỗ rẽ thứ hai."
+    ],
+    [
+     "Is there a cathedral in your neighbourhood? – No, ___.",
+     "there isn't",
+     "it isn't",
+     "there aren't",
+     "I don't",
+     "Is there…? → Yes, there is. / No, there isn't."
+    ]
+   ],
+   "st": [
+    [
+     "Life in the city is noisier than life in the countryside.",
+     "Cuộc sống ở thành phố ồn ào hơn ở nông thôn."
+    ],
+    [
+     "My neighbourhood is more peaceful than yours.",
+     "Khu phố của mình yên bình hơn khu phố của bạn."
+    ],
+    [
+     "Can you tell me the way to the post office?",
+     "Bạn chỉ giúp mình đường đến bưu điện được không?"
+    ],
+    [
+     "Go straight. Take the second turning on the left.",
+     "Đi thẳng. Rẽ trái ở chỗ rẽ thứ hai."
+    ],
+    [
+     "It's on your right.",
+     "Nó ở bên tay phải của bạn."
+    ]
+   ]
+  },
+  {
+   "n": "Unit 5",
+   "t": "Natural wonders of Viet Nam",
+   "v": [
+    [
+     "natural wonder",
+     "kỳ quan thiên nhiên",
+     "",
+     "/ˌnætʃrəl ˈwʌndə(r)/"
+    ],
+    [
+     "island",
+     "hòn đảo",
+     "nature",
+     "/ˈaɪlənd/"
+    ],
+    [
+     "cave",
+     "hang động",
+     "nature",
+     "/keɪv/"
+    ],
+    [
+     "desert",
+     "sa mạc",
+     "nature",
+     "/ˈdezət/"
+    ],
+    [
+     "mountain",
+     "núi",
+     "nature",
+     "/ˈmaʊntən/"
+    ],
+    [
+     "waterfall",
+     "thác nước",
+     "nature",
+     "/ˈwɔːtəfɔːl/"
+    ],
+    [
+     "forest",
+     "rừng",
+     "nature",
+     "/ˈfɒrɪst/"
+    ],
+    [
+     "beach",
+     "bãi biển",
+     "nature",
+     "/biːtʃ/"
+    ],
+    [
+     "landscape",
+     "phong cảnh",
+     "",
+     "/ˈlændskeɪp/"
+    ],
+    [
+     "scenery",
+     "cảnh quan",
+     "",
+     "/ˈsiːnəri/"
+    ],
+    [
+     "slope",
+     "con dốc",
+     "",
+     "/sləʊp/"
+    ],
+    [
+     "attraction",
+     "điểm thu hút du khách",
+     "",
+     "/əˈtrækʃn/"
+    ],
+    [
+     "compass",
+     "la bàn",
+     "travel",
+     "/ˈkʌmpəs/"
+    ],
+    [
+     "sleeping bag",
+     "túi ngủ",
+     "travel",
+     "/ˈsliːpɪŋ bæɡ/"
+    ],
+    [
+     "backpack",
+     "ba lô",
+     "travel",
+     "/ˈbækpæk/"
+    ],
+    [
+     "suncream",
+     "kem chống nắng",
+     "travel",
+     "/ˈsʌnkriːm/"
+    ],
+    [
+     "plaster",
+     "băng dán vết thương",
+     "travel",
+     "/ˈplɑːstə(r)/"
+    ],
+    [
+     "scissors",
+     "cái kéo",
+     "travel",
+     "/ˈsɪzəz/"
+    ]
+   ],
+   "s": [
+    [
+     "You ___ pick the flowers in the national park. It's a rule.",
+     "mustn't",
+     "must",
+     "should",
+     "can",
+     "mustn't = không được phép (theo quy định)."
+    ],
+    [
+     "You ___ wear suncream at the beach. It's a good idea.",
+     "should",
+     "mustn't",
+     "shouldn't",
+     "don't",
+     "should = nên (lời khuyên)."
+    ],
+    [
+     "Ha Long Bay is famous ___ its islands and caves.",
+     "for",
+     "with",
+     "of",
+     "at",
+     "be famous / popular for = nổi tiếng về."
+    ],
+    [
+     "We are lost in the forest. We need a ___.",
+     "compass",
+     "plaster",
+     "scissors",
+     "suncream",
+     "compass = la bàn, giúp tìm đường."
+    ],
+    [
+     "How ___ islands are there in Ha Long Bay?",
+     "many",
+     "much",
+     "any",
+     "some",
+     "How many + danh từ đếm được số nhiều."
+    ]
+   ],
+   "st": [
+    [
+     "Ha Long Bay is famous for its islands and caves.",
+     "Vịnh Hạ Long nổi tiếng với các hòn đảo và hang động."
+    ],
+    [
+     "You must wear a life jacket.",
+     "Bạn phải mặc áo phao."
+    ],
+    [
+     "You mustn't pick the flowers.",
+     "Bạn không được hái hoa."
+    ],
+    [
+     "You should bring suncream.",
+     "Bạn nên mang theo kem chống nắng."
+    ],
+    [
+     "How many islands are there in Ha Long Bay?",
+     "Vịnh Hạ Long có bao nhiêu hòn đảo?"
+    ]
+   ]
+  },
+  {
+   "n": "Unit 6",
+   "t": "Our Tet holiday",
+   "v": [
+    [
+     "celebrate",
+     "tổ chức, ăn mừng",
+     "",
+     "/ˈselɪbreɪt/"
+    ],
+    [
+     "decorate",
+     "trang trí",
+     "",
+     "/ˈdekəreɪt/"
+    ],
+    [
+     "peach flower",
+     "hoa đào",
+     "",
+     "/ˈpiːtʃ ˌflaʊə(r)/"
+    ],
+    [
+     "firework",
+     "pháo hoa",
+     "",
+     "/ˈfaɪəwɜːk/"
+    ],
+    [
+     "lucky money",
+     "tiền lì xì",
+     "",
+     "/ˌlʌki ˈmʌni/"
+    ],
+    [
+     "red envelope",
+     "bao lì xì",
+     "",
+     "/ˌred ˈenvələʊp/"
+    ],
+    [
+     "wish",
+     "điều ước; chúc",
+     "",
+     "/wɪʃ/"
+    ],
+    [
+     "relative",
+     "họ hàng",
+     "",
+     "/ˈrelətɪv/"
+    ],
+    [
+     "special food",
+     "món ăn đặc biệt",
+     "",
+     "/ˌspeʃl ˈfuːd/"
+    ],
+    [
+     "New Year's Eve",
+     "đêm giao thừa",
+     "",
+     "/ˌnjuː jɪəz ˈiːv/"
+    ],
+    [
+     "custom",
+     "phong tục",
+     "",
+     "/ˈkʌstəm/"
+    ],
+    [
+     "luck",
+     "sự may mắn",
+     "",
+     "/lʌk/"
+    ],
+    [
+     "gathering",
+     "sự sum họp",
+     "",
+     "/ˈɡæðərɪŋ/"
+    ],
+    [
+     "shopping",
+     "việc mua sắm",
+     "",
+     "/ˈʃɒpɪŋ/"
+    ],
+    [
+     "cheer",
+     "reo hò",
+     "",
+     "/tʃɪə(r)/"
+    ]
+   ],
+   "s": [
+    [
+     "Mum buys ___ peach flowers for Tet.",
+     "some",
+     "any",
+     "much",
+     "a",
+     "Câu khẳng định dùng some."
+    ],
+    [
+     "There isn't ___ milk in the fridge.",
+     "any",
+     "some",
+     "many",
+     "a",
+     "Câu phủ định và câu hỏi dùng any."
+    ],
+    [
+     "Children ___ help their parents clean the house before Tet.",
+     "should",
+     "shouldn't",
+     "mustn't",
+     "doesn't",
+     "should = nên làm."
+    ],
+    [
+     "We ___ break things at Tet. It's bad luck.",
+     "shouldn't",
+     "should",
+     "must",
+     "can",
+     "shouldn't = không nên làm."
+    ],
+    [
+     "People buy salt to wish for good ___.",
+     "luck",
+     "lucky",
+     "luckily",
+     "lucks",
+     "good luck: luck là danh từ."
+    ]
+   ],
+   "st": [
+    [
+     "At Tet, we decorate our houses with peach flowers.",
+     "Vào dịp Tết, chúng mình trang trí nhà bằng hoa đào."
+    ],
+    [
+     "Children get lucky money in red envelopes.",
+     "Trẻ em được nhận tiền lì xì trong bao lì xì đỏ."
+    ],
+    [
+     "You should help your parents clean the house.",
+     "Bạn nên giúp bố mẹ dọn nhà."
+    ],
+    [
+     "You shouldn't break things at Tet.",
+     "Bạn không nên làm vỡ đồ vào dịp Tết."
+    ],
+    [
+     "Mum buys some peach flowers. There isn't any milk.",
+     "Mẹ mua vài cành hoa đào. Không còn chút sữa nào."
+    ]
+   ]
+  }
+ ],
+ "ex": [
+  {
+   "k": "II · Trọng âm · Câu 1",
+   "p": "Chọn từ có trọng âm khác: noisy, quiet, enjoy, heavy",
+   "o": [
+    "noisy",
+    "quiet",
+    "enjoy",
+    "heavy"
+   ],
+   "a": 2,
+   "ex": "enjoy /ɪnˈdʒɔɪ/ nhấn âm 2; các từ còn lại nhấn âm 1.",
+   "keep": 1
+  },
+  {
+   "k": "II · Trọng âm · Câu 2",
+   "p": "Chọn từ có trọng âm khác: remember, arrive, behave, busy",
+   "o": [
+    "remember",
+    "arrive",
+    "behave",
+    "busy"
+   ],
+   "a": 3,
+   "ex": "busy /ˈbɪzi/ nhấn âm 1; các từ còn lại nhấn âm 2.",
+   "keep": 1
+  },
+  {
+   "k": "II · Trọng âm · Câu 3",
+   "p": "Chọn từ có trọng âm khác: peaceful, modern, crowded, enjoy",
+   "o": [
+    "peaceful",
+    "modern",
+    "crowded",
+    "enjoy"
+   ],
+   "a": 3,
+   "ex": "enjoy nhấn âm 2; các từ còn lại nhấn âm 1.",
+   "keep": 1
+  },
+  {
+   "k": "II · Trọng âm · Câu 4",
+   "p": "Chọn từ có trọng âm khác: visit, outside, welcome, busy",
+   "o": [
+    "visit",
+    "outside",
+    "welcome",
+    "busy"
+   ],
+   "a": 1,
+   "ex": "outside /ˌaʊtˈsaɪd/ nhấn âm 2; các từ còn lại nhấn âm 1.",
+   "keep": 1
+  },
+  {
+   "k": "II · Trọng âm · Câu 5",
+   "p": "Chọn từ có trọng âm khác: temple, arrive, market, suburb",
+   "o": [
+    "temple",
+    "arrive",
+    "market",
+    "suburb"
+   ],
+   "a": 1,
+   "ex": "arrive /əˈraɪv/ nhấn âm 2; các từ còn lại nhấn âm 1.",
+   "keep": 1
+  },
+  {
+   "k": "II · Trọng âm · Câu 6",
+   "p": "Chọn từ có trọng âm khác: behave, flower, invite, agree",
+   "o": [
+    "behave",
+    "flower",
+    "invite",
+    "agree"
+   ],
+   "a": 1,
+   "ex": "flower /ˈflaʊə(r)/ nhấn âm 1; các từ còn lại nhấn âm 2.",
+   "keep": 1
+  },
+  {
+   "k": "II · Trọng âm · Câu 7",
+   "p": "Chọn từ có trọng âm khác: mountain, river, explore, island",
+   "o": [
+    "mountain",
+    "river",
+    "explore",
+    "island"
+   ],
+   "a": 2,
+   "ex": "explore /ɪkˈsplɔː(r)/ nhấn âm 2; các từ còn lại nhấn âm 1.",
+   "keep": 1
+  },
+  {
+   "k": "II · Trọng âm · Câu 8",
+   "p": "Chọn từ có trọng âm khác: arrive, enjoy, market, invite",
+   "o": [
+    "arrive",
+    "enjoy",
+    "market",
+    "invite"
+   ],
+   "a": 2,
+   "ex": "market /ˈmɑːkɪt/ nhấn âm 1; các từ còn lại nhấn âm 2.",
+   "keep": 1
+  },
+  {
+   "k": "II · Trọng âm · Câu 9",
+   "p": "Chọn từ có trọng âm khác: crowded, boring, behave, quiet",
+   "o": [
+    "crowded",
+    "boring",
+    "behave",
+    "quiet"
+   ],
+   "a": 2,
+   "ex": "behave /bɪˈheɪv/ nhấn âm 2; các từ còn lại nhấn âm 1.",
+   "keep": 1
+  },
+  {
+   "k": "II · Trọng âm · Câu 10",
+   "p": "Chọn từ có trọng âm khác: arrive, decide, invite, desert",
+   "o": [
+    "arrive",
+    "decide",
+    "invite",
+    "desert"
+   ],
+   "a": 3,
+   "ex": "desert /ˈdezət/ (sa mạc) nhấn âm 1; các từ còn lại nhấn âm 2.",
+   "keep": 1
+  },
+  {
+   "k": "III · Trắc nghiệm · Câu 1",
+   "p": "My neighbourhood is very convenient because there is a ___ station nearby. I can get the train easily.",
+   "o": [
+    "police",
+    "temple",
+    "office",
+    "railway"
+   ],
+   "a": 3,
+   "ex": "railway station = ga tàu hỏa, nơi bắt tàu.",
+   "keep": 1
+  },
+  {
+   "k": "III · Trắc nghiệm · Câu 2",
+   "p": "I love my neighbourhood because it is ___. There are not many cars.",
+   "o": [
+    "peaceful",
+    "crowded",
+    "expensive",
+    "noisy"
+   ],
+   "a": 0,
+   "ex": "Không nhiều xe → yên bình (peaceful).",
+   "keep": 1
+  },
+  {
+   "k": "III · Trắc nghiệm · Câu 3",
+   "p": "It's so sunny today. I need to put on some ___.",
+   "o": [
+    "sleeping bag",
+    "plaster",
+    "scissors",
+    "suncream"
+   ],
+   "a": 3,
+   "ex": "Trời nắng → bôi kem chống nắng (suncream).",
+   "keep": 1
+  },
+  {
+   "k": "III · Trắc nghiệm · Câu 4",
+   "p": "A ___ is very useful when you go camping overnight.",
+   "o": [
+    "compass",
+    "backpack",
+    "suncream",
+    "sleeping bag"
+   ],
+   "a": 3,
+   "ex": "Cắm trại qua đêm → cần túi ngủ (sleeping bag).",
+   "keep": 1
+  },
+  {
+   "k": "III · Trắc nghiệm · Câu 5",
+   "p": "At Tet, we decorate our houses with ___.",
+   "o": [
+    "peach flowers",
+    "Chung Cake",
+    "sleeping bags",
+    "compasses"
+   ],
+   "a": 0,
+   "ex": "Tết trang trí nhà bằng hoa đào (peach flowers).",
+   "keep": 1
+  },
+  {
+   "k": "III · Trắc nghiệm · Câu 6",
+   "p": "Children are happy and excited at Tet because they often receive ___ in red envelopes.",
+   "o": [
+    "fireworks",
+    "furniture",
+    "housework",
+    "lucky money"
+   ],
+   "a": 3,
+   "ex": "Bao lì xì đỏ đựng tiền lì xì (lucky money).",
+   "keep": 1
+  },
+  {
+   "k": "III · Trắc nghiệm · Câu 7",
+   "p": "This is a difficult lesson, so only ___ students can understand it.",
+   "o": [
+    "some",
+    "a few",
+    "much",
+    "many"
+   ],
+   "a": 1,
+   "ex": "only a few = chỉ một vài (danh từ đếm được).",
+   "keep": 1
+  },
+  {
+   "k": "III · Trắc nghiệm · Câu 8",
+   "p": "The children ___ help their parents with housework at home.",
+   "o": [
+    "should",
+    "mustn't",
+    "shouldn't",
+    "doesn't"
+   ],
+   "a": 0,
+   "ex": "Giúp bố mẹ việc nhà là việc nên làm → should.",
+   "keep": 1
+  },
+  {
+   "k": "III · Trắc nghiệm · Câu 9",
+   "p": "Mr. Andy: \"Excuse me, can you show me the way to the cathedral?\" – Hoa: \"___\"",
+   "o": [
+    "No, thank you.",
+    "Yes, I do.",
+    "It's very beautiful.",
+    "Go along this street. It's on your left."
+   ],
+   "a": 3,
+   "ex": "Hỏi đường → trả lời bằng cách chỉ đường.",
+   "keep": 1
+  },
+  {
+   "k": "III · Trắc nghiệm · Câu 10",
+   "p": "Phong: \"Let's go for a picnic this Sunday.\" – Nam: \"___\"",
+   "o": [
+    "You're welcome.",
+    "No, I haven't.",
+    "That's fine. See you then.",
+    "Happy New Year!"
+   ],
+   "a": 2,
+   "ex": "Đồng ý lời rủ: That's fine. See you then.",
+   "keep": 1
+  },
+  {
+   "k": "III · Trắc nghiệm · Câu 11",
+   "p": "Nick wants to take a train to Ha Noi. He goes to the railway ___.",
+   "o": [
+    "gallery",
+    "cathedral",
+    "station",
+    "temple"
+   ],
+   "a": 2,
+   "ex": "railway station = ga tàu hỏa.",
+   "keep": 1
+  },
+  {
+   "k": "III · Trắc nghiệm · Câu 12",
+   "p": "The museum has no games or films. Children think it is ___.",
+   "o": [
+    "modern",
+    "boring",
+    "beautiful",
+    "peaceful"
+   ],
+   "a": 1,
+   "ex": "Không có trò chơi hay phim → nhàm chán (boring).",
+   "keep": 1
+  },
+  {
+   "k": "III · Trắc nghiệm · Câu 13",
+   "p": "I have a small cut on my finger. Please pass me the ___.",
+   "o": [
+    "scissors",
+    "suncream",
+    "plaster",
+    "compass"
+   ],
+   "a": 2,
+   "ex": "Vết đứt tay → băng dán (plaster).",
+   "keep": 1
+  },
+  {
+   "k": "III · Trắc nghiệm · Câu 14",
+   "p": "Mai carries her books to school in a ___.",
+   "o": [
+    "hat",
+    "compass",
+    "backpack",
+    "plaster"
+   ],
+   "a": 2,
+   "ex": "Đựng sách đi học → ba lô (backpack).",
+   "keep": 1
+  },
+  {
+   "k": "III · Trắc nghiệm · Câu 15",
+   "p": "At midnight, Nam makes a ___. He hopes to get a new bike.",
+   "o": [
+    "relative",
+    "wish",
+    "firework",
+    "envelope"
+   ],
+   "a": 1,
+   "ex": "make a wish = ước một điều.",
+   "keep": 1
+  },
+  {
+   "k": "III · Trắc nghiệm · Câu 16",
+   "p": "At Tet, every family prepares ___ for the big dinner.",
+   "o": [
+    "special food",
+    "lucky money",
+    "peach flowers",
+    "new clothes"
+   ],
+   "a": 0,
+   "ex": "Chuẩn bị bữa tối lớn → món ăn đặc biệt (special food).",
+   "keep": 1
+  },
+  {
+   "k": "III · Trắc nghiệm · Câu 17",
+   "p": "Mum buys ___ peach flowers for Tet.",
+   "o": [
+    "any",
+    "some",
+    "much",
+    "a"
+   ],
+   "a": 1,
+   "ex": "Câu khẳng định, danh từ số nhiều → some.",
+   "keep": 1
+  },
+  {
+   "k": "III · Trắc nghiệm · Câu 18",
+   "p": "At Tet, children ___ say \"Happy New Year\" to their relatives.",
+   "o": [
+    "shouldn't",
+    "should",
+    "mustn't",
+    "don't"
+   ],
+   "a": 1,
+   "ex": "Chúc Tết họ hàng là việc nên làm → should.",
+   "keep": 1
+  },
+  {
+   "k": "III · Trắc nghiệm · Câu 19",
+   "p": "Tom: \"Excuse me. Could you tell me the way to the supermarket?\" – Anna: \"___\"",
+   "o": [
+    "Go straight ahead.",
+    "It is very crowded.",
+    "I like fresh fruit.",
+    "It is open today."
+   ],
+   "a": 0,
+   "ex": "Hỏi đường → Go straight ahead (đi thẳng).",
+   "keep": 1
+  },
+  {
+   "k": "III · Trắc nghiệm · Câu 20",
+   "p": "Alice: \"___\" – Elena: \"How about 9 o'clock?\"",
+   "o": [
+    "Where can we meet?",
+    "What time can we meet?",
+    "Who can we meet?",
+    "Why can we meet?"
+   ],
+   "a": 1,
+   "ex": "Trả lời bằng giờ → câu hỏi What time.",
+   "keep": 1
+  },
+  {
+   "k": "III · Trắc nghiệm · Câu 21",
+   "p": "Let's visit the art ___ and see the paintings.",
+   "o": [
+    "station",
+    "square",
+    "gallery",
+    "cathedral"
+   ],
+   "a": 2,
+   "ex": "art gallery = phòng trưng bày tranh.",
+   "keep": 1
+  },
+  {
+   "k": "III · Trắc nghiệm · Câu 22",
+   "p": "The cathedral is very old, but the shopping centre is ___.",
+   "o": [
+    "boring",
+    "quiet",
+    "busy",
+    "modern"
+   ],
+   "a": 3,
+   "ex": "but nối hai ý trái ngược: old ↔ modern.",
+   "keep": 1
+  },
+  {
+   "k": "III · Trắc nghiệm · Câu 23",
+   "p": "We are lost in the forest. Please give me the ___.",
+   "o": [
+    "suncream",
+    "compass",
+    "plaster",
+    "scissors"
+   ],
+   "a": 1,
+   "ex": "Bị lạc → cần la bàn (compass).",
+   "keep": 1
+  },
+  {
+   "k": "III · Trắc nghiệm · Câu 24",
+   "p": "My sleeping ___ is warm and soft.",
+   "o": [
+    "coat",
+    "bag",
+    "backpack",
+    "plaster"
+   ],
+   "a": 1,
+   "ex": "sleeping bag = túi ngủ.",
+   "keep": 1
+  },
+  {
+   "k": "III · Trắc nghiệm · Câu 25",
+   "p": "Look at the sky! There are so many colourful ___!",
+   "o": [
+    "wishes",
+    "envelopes",
+    "fireworks",
+    "relatives"
+   ],
+   "a": 2,
+   "ex": "Trên trời nhiều màu sắc → pháo hoa (fireworks).",
+   "keep": 1
+  },
+  {
+   "k": "III · Trắc nghiệm · Câu 26",
+   "p": "We only eat banh chung at Tet. It is our ___.",
+   "o": [
+    "special food",
+    "lucky money",
+    "peach blossom",
+    "red envelope"
+   ],
+   "a": 0,
+   "ex": "Bánh chưng là món ăn đặc biệt (special food).",
+   "keep": 1
+  },
+  {
+   "k": "III · Trắc nghiệm · Câu 27",
+   "p": "How ___ islands are there in Ha Long Bay?",
+   "o": [
+    "much",
+    "any",
+    "many",
+    "some"
+   ],
+   "a": 2,
+   "ex": "How many + danh từ đếm được số nhiều.",
+   "keep": 1
+  },
+  {
+   "k": "III · Trắc nghiệm · Câu 28",
+   "p": "It is a rule in Cuc Phuong National Park. You ___ pick the flowers.",
+   "o": [
+    "mustn't",
+    "can",
+    "must",
+    "should"
+   ],
+   "a": 0,
+   "ex": "Quy định cấm → mustn't.",
+   "keep": 1
+  },
+  {
+   "k": "III · Trắc nghiệm · Câu 29",
+   "p": "Ben: \"___\" – Lucy: \"Turn left at the corner.\"",
+   "o": [
+    "Where is the post office?",
+    "Is the post office big?",
+    "Is the post office open today?",
+    "Do you like the post office?"
+   ],
+   "a": 0,
+   "ex": "Trả lời bằng chỉ đường → câu hỏi Where.",
+   "keep": 1
+  },
+  {
+   "k": "III · Trắc nghiệm · Câu 30",
+   "p": "Steven: \"Let's go for a picnic.\" – Duong: \"___\"",
+   "o": [
+    "That's my bag.",
+    "That's a cave.",
+    "That's too old.",
+    "That's fine."
+   ],
+   "a": 3,
+   "ex": "Đồng ý lời rủ: That's fine.",
+   "keep": 1
+  },
+  {
+   "k": "III · Trắc nghiệm · Câu 31",
+   "p": "The streets in the city centre are always noisy and ___ with heavy traffic.",
+   "o": [
+    "peaceful",
+    "crowded",
+    "quiet",
+    "clean"
+   ],
+   "a": 1,
+   "ex": "Ồn ào, xe cộ đông → crowded.",
+   "keep": 1
+  },
+  {
+   "k": "III · Trắc nghiệm · Câu 32",
+   "p": "Can you tell me the way to the nearest ___? I need to send some letters.",
+   "o": [
+    "art gallery",
+    "post office",
+    "railway station",
+    "cathedral"
+   ],
+   "a": 1,
+   "ex": "Gửi thư → bưu điện (post office).",
+   "keep": 1
+  },
+  {
+   "k": "III · Trắc nghiệm · Câu 33",
+   "p": "A ___ is very useful when you go camping overnight in the mountains.",
+   "o": [
+    "sleeping bag",
+    "plaster",
+    "scissors",
+    "suncream"
+   ],
+   "a": 0,
+   "ex": "Cắm trại qua đêm → túi ngủ.",
+   "keep": 1
+  },
+  {
+   "k": "III · Trắc nghiệm · Câu 34",
+   "p": "Before going to the beach, you should put on some ___ to protect your skin.",
+   "o": [
+    "compass",
+    "backpack",
+    "suncream",
+    "scissors"
+   ],
+   "a": 2,
+   "ex": "Bảo vệ da → kem chống nắng.",
+   "keep": 1
+  },
+  {
+   "k": "III · Trắc nghiệm · Câu 35",
+   "p": "Before Tet, Vietnamese people usually clean their homes and decorate them with ___.",
+   "o": [
+    "peach flowers",
+    "fireworks",
+    "sleeping bags",
+    "compasses"
+   ],
+   "a": 0,
+   "ex": "Trang trí nhà ngày Tết → hoa đào.",
+   "keep": 1
+  },
+  {
+   "k": "III · Trắc nghiệm · Câu 36",
+   "p": "Children look forward to Tet because they often receive ___ in red envelopes.",
+   "o": [
+    "fireworks",
+    "furniture",
+    "housework",
+    "lucky money"
+   ],
+   "a": 3,
+   "ex": "Bao lì xì đựng tiền lì xì.",
+   "keep": 1
+  },
+  {
+   "k": "III · Trắc nghiệm · Câu 37",
+   "p": "My mother bought ___ fresh fruits to prepare for the New Year's party.",
+   "o": [
+    "some",
+    "any",
+    "much",
+    "many"
+   ],
+   "a": 0,
+   "ex": "Câu khẳng định → some.",
+   "keep": 1
+  },
+  {
+   "k": "III · Trắc nghiệm · Câu 38",
+   "p": "You ___ wear a life jacket when taking a boat tour on the river. It is compulsory.",
+   "o": [
+    "must",
+    "mustn't",
+    "shouldn't",
+    "can"
+   ],
+   "a": 0,
+   "ex": "compulsory = bắt buộc → must.",
+   "keep": 1
+  },
+  {
+   "k": "III · Trắc nghiệm · Câu 39",
+   "p": "Mr. Andy: \"Excuse me, where's the nearest railway station?\" – Hoa: \"___\"",
+   "o": [
+    "No, thank you.",
+    "Yes, I do.",
+    "It's very beautiful.",
+    "Go along this street. It's on your left."
+   ],
+   "a": 3,
+   "ex": "Hỏi đường → chỉ đường.",
+   "keep": 1
+  },
+  {
+   "k": "III · Trắc nghiệm · Câu 40",
+   "p": "Phong: \"Let's go for a picnic this Sunday.\" – Nam: \"___\"",
+   "o": [
+    "That's fine. See you then.",
+    "No, I haven't.",
+    "You're welcome.",
+    "Happy New Year!"
+   ],
+   "a": 0,
+   "ex": "Đồng ý lời rủ: That's fine. See you then.",
+   "keep": 1
+  },
+  {
+   "k": "III · Trắc nghiệm · Câu 41",
+   "p": "You can see many beautiful paintings in an ___.",
+   "o": [
+    "art gallery",
+    "railway station",
+    "square",
+    "temple"
+   ],
+   "a": 0,
+   "ex": "Tranh vẽ → phòng trưng bày (art gallery); có \"an\" vì art bắt đầu bằng nguyên âm.",
+   "keep": 1
+  },
+  {
+   "k": "III · Trắc nghiệm · Câu 42",
+   "p": "My neighbourhood is very ___. There are always a lot of people in the streets.",
+   "o": [
+    "quiet",
+    "peaceful",
+    "crowded",
+    "boring"
+   ],
+   "a": 2,
+   "ex": "Nhiều người → đông đúc (crowded).",
+   "keep": 1
+  },
+  {
+   "k": "III · Trắc nghiệm · Câu 43",
+   "p": "It's so sunny today. I need to put on some ___.",
+   "o": [
+    "plaster",
+    "suncream",
+    "compass",
+    "scissors"
+   ],
+   "a": 1,
+   "ex": "Trời nắng → kem chống nắng.",
+   "keep": 1
+  },
+  {
+   "k": "III · Trắc nghiệm · Câu 44",
+   "p": "We're lost. Please give me the ___.",
+   "o": [
+    "backpack",
+    "sleeping bag",
+    "compass",
+    "plaster"
+   ],
+   "a": 2,
+   "ex": "Bị lạc → la bàn.",
+   "keep": 1
+  },
+  {
+   "k": "III · Trắc nghiệm · Câu 45",
+   "p": "At Tet, we decorate our houses with ___ flowers.",
+   "o": [
+    "peach",
+    "apple",
+    "orange",
+    "grape"
+   ],
+   "a": 0,
+   "ex": "peach flowers = hoa đào.",
+   "keep": 1
+  },
+  {
+   "k": "III · Trắc nghiệm · Câu 46",
+   "p": "On New Year's Eve, my family often ___ fireworks.",
+   "o": [
+    "watches",
+    "visits",
+    "gives",
+    "cleans"
+   ],
+   "a": 0,
+   "ex": "watch fireworks = xem pháo hoa.",
+   "keep": 1
+  },
+  {
+   "k": "III · Trắc nghiệm · Câu 47",
+   "p": "There isn't ___ milk in the fridge. It's empty.",
+   "o": [
+    "some",
+    "any",
+    "many",
+    "a"
+   ],
+   "a": 1,
+   "ex": "Câu phủ định → any.",
+   "keep": 1
+  },
+  {
+   "k": "III · Trắc nghiệm · Câu 48",
+   "p": "We ___ litter in the school yard.",
+   "o": [
+    "must",
+    "mustn't",
+    "should",
+    "can"
+   ],
+   "a": 1,
+   "ex": "Cấm xả rác → mustn't.",
+   "keep": 1
+  },
+  {
+   "k": "III · Trắc nghiệm · Câu 49",
+   "p": "A: \"Excuse me. Could you tell me the way to the cinema, please?\" – B: \"___\"",
+   "o": [
+    "Go along this street. It's on your left.",
+    "Yes, there is.",
+    "That's fine.",
+    "It's very noisy."
+   ],
+   "a": 0,
+   "ex": "Hỏi đường → chỉ đường.",
+   "keep": 1
+  },
+  {
+   "k": "III · Trắc nghiệm · Câu 50",
+   "p": "Duong: \"What time can we meet?\" – Steven: \"How about 9 o'clock?\" – Duong: \"___\"",
+   "o": [
+    "It's on your right.",
+    "Sure. I'll meet you at that time.",
+    "Yes, there is.",
+    "No, try again."
+   ],
+   "a": 1,
+   "ex": "Đồng ý giờ hẹn → Sure. I'll meet you at that time.",
+   "keep": 1
+  },
+  {
+   "k": "IV · Biển báo · Câu 1",
+   "p": "What does this sign mean?",
+   "o": [
+    "You should knock before you enter.",
+    "You mustn't knock the door.",
+    "You should ring the bell before entering.",
+    "Please stand outside."
+   ],
+   "a": 0,
+   "ex": "Biển ghi gõ cửa trước khi vào → You should knock before you enter.",
+   "ctx": "Biển báo: KNOCK BEFORE ENTERING (gõ cửa trước khi vào).",
+   "keep": 1
+  },
+  {
+   "k": "IV · Biển báo · Câu 2",
+   "p": "Which sentence is CORRECT according to the notice?",
+   "o": [
+    "Students should talk with friends.",
+    "Students must make noise.",
+    "Students mustn't speak loudly.",
+    "Students should only read one book."
+   ],
+   "a": 2,
+   "ex": "NO LOUD TALKING = không được nói to.",
+   "ctx": "Thông báo: NOTICE – KEEP QUIET! NO LOUD TALKING!",
+   "keep": 1
+  },
+  {
+   "k": "IV · Biển báo · Câu 3",
+   "p": "What does this sign mean?",
+   "o": [
+    "You should speak loudly here.",
+    "You should keep quiet here.",
+    "You should sing songs here.",
+    "You should play music here."
+   ],
+   "a": 1,
+   "ex": "Ngón tay đặt lên môi = giữ im lặng.",
+   "ctx": "Biển báo: hình người đặt ngón tay lên môi (ra hiệu giữ im lặng).",
+   "keep": 1
+  },
+  {
+   "k": "IV · Biển báo · Câu 4",
+   "p": "What does this notice mean?",
+   "o": [
+    "You should run before going in.",
+    "You should ask before going in.",
+    "You should smile before going in.",
+    "You should eat before going in."
+   ],
+   "a": 1,
+   "ex": "Gõ cửa là cách hỏi xin phép trước khi vào.",
+   "ctx": "Thông báo: NOTICE – PLEASE KNOCK BEFORE ENTERING (kèm hình bàn tay gõ cửa).",
+   "keep": 1
+  },
+  {
+   "k": "IV · Biển báo · Câu 5",
+   "p": "What does this sign mean?",
+   "o": [
+    "You mustn't buy food or drinks here.",
+    "You should sell food or drinks here.",
+    "You mustn't have food or drink here.",
+    "You must drop food or drinks here."
+   ],
+   "a": 2,
+   "ex": "Đồ ăn, nước uống bị gạch chéo = không được ăn uống ở đây.",
+   "ctx": "Biển báo: hình đồ ăn và ly nước bị gạch chéo trong vòng tròn đỏ.",
+   "keep": 1
+  },
+  {
+   "k": "IV · Biển báo · Câu 6",
+   "p": "What does this notice mean?",
+   "o": [
+    "You shouldn't read books here.",
+    "You shouldn't make noise here.",
+    "You shouldn't sit down here.",
+    "You shouldn't study hard here."
+   ],
+   "a": 1,
+   "ex": "Quiet please = xin giữ yên lặng → không nên làm ồn.",
+   "ctx": "Thông báo: Library – Quiet Please.",
+   "keep": 1
+  },
+  {
+   "k": "IV · Biển báo · Câu 7",
+   "p": "What does this sign mean?",
+   "o": [
+    "You cannot bring food and drinks inside.",
+    "You can eat and drink here.",
+    "You must buy food at the door.",
+    "Please finish your lunch here."
+   ],
+   "a": 0,
+   "ex": "Không được ăn uống → không được mang đồ ăn, nước uống vào.",
+   "ctx": "Biển báo: hình đồ ăn và ly nước bị gạch chéo – NO EATING OR DRINKING.",
+   "keep": 1
+  },
+  {
+   "k": "IV · Biển báo · Câu 8",
+   "p": "Which sentence is CORRECT according to the notice?",
+   "o": [
+    "Students should put their shoes under the desks in the room.",
+    "Students can wear their shoes inside the room.",
+    "Students must buy new shoes before taking the final test.",
+    "Students must leave their shoes outside before going into the room."
+   ],
+   "a": 3,
+   "ex": "Thông báo yêu cầu cởi giày và để bên ngoài trước khi vào phòng.",
+   "ctx": "Thông báo: NOTICE – PLEASE TAKE OFF YOUR SHOES and leave them outside before entering the room.",
+   "keep": 1
+  },
+  {
+   "k": "IV · Biển báo · Câu 9",
+   "p": "What does this sign at the library mean?",
+   "o": [
+    "You should eat or drink in the library.",
+    "You must bring food to the library.",
+    "You shouldn't eat or drink in the library.",
+    "You mustn't keep quiet in the library."
+   ],
+   "a": 2,
+   "ex": "Không ăn uống trong thư viện.",
+   "ctx": "Biển báo trong thư viện: hình đồ ăn và ly nước bị gạch chéo.",
+   "keep": 1
+  },
+  {
+   "k": "IV · Biển báo · Câu 10",
+   "p": "What does this notice on the door mean?",
+   "o": [
+    "You mustn't knock before you enter.",
+    "You shouldn't enter the room.",
+    "You must run into the room.",
+    "You should knock before you enter."
+   ],
+   "a": 3,
+   "ex": "Gõ cửa trước khi vào.",
+   "ctx": "Thông báo trên cửa: KNOCK BEFORE ENTERING.",
+   "keep": 1
+  },
+  {
+   "k": "V · Đọc điền từ · Câu 1",
+   "p": "Chỗ trống (1) là:",
+   "o": [
+    "landscapes",
+    "festivals",
+    "buildings",
+    "museums"
+   ],
+   "a": 0,
+   "ex": "amazing landscapes = phong cảnh tuyệt đẹp.",
+   "ctx": "Mui Ne is a famous coastal town in Binh Thuan Province, and it is popular for its amazing (1) ___. The sand has different (2) ___: white, yellow, red ... It's like a (3) ___ here. You can ride a bike down the slopes. You can also fly (4) ___, or have a picnic by the (5) ___. Besides outdoor activities, visitors can try delicious fresh seafood at local restaurants. The best time to visit the Mui Ne Sand Dunes is early morning or late afternoon because the weather is cool and nice for taking photos. Remember to wear (6) ___ and bring water. It is truly a wonderful place for a family holiday.",
+   "keep": 1
+  },
+  {
+   "k": "V · Đọc điền từ · Câu 2",
+   "p": "Chỗ trống (2) là:",
+   "o": [
+    "sizes",
+    "shapes",
+    "colours",
+    "weights"
+   ],
+   "a": 2,
+   "ex": "Sau đó liệt kê white, yellow, red → colours.",
+   "ctx": "Mui Ne is a famous coastal town in Binh Thuan Province, and it is popular for its amazing (1) ___. The sand has different (2) ___: white, yellow, red ... It's like a (3) ___ here. You can ride a bike down the slopes. You can also fly (4) ___, or have a picnic by the (5) ___. Besides outdoor activities, visitors can try delicious fresh seafood at local restaurants. The best time to visit the Mui Ne Sand Dunes is early morning or late afternoon because the weather is cool and nice for taking photos. Remember to wear (6) ___ and bring water. It is truly a wonderful place for a family holiday.",
+   "keep": 1
+  },
+  {
+   "k": "V · Đọc điền từ · Câu 3",
+   "p": "Chỗ trống (3) là:",
+   "o": [
+    "forest",
+    "desert",
+    "mountain",
+    "valley"
+   ],
+   "a": 1,
+   "ex": "Cát khắp nơi → giống sa mạc (desert).",
+   "ctx": "Mui Ne is a famous coastal town in Binh Thuan Province, and it is popular for its amazing (1) ___. The sand has different (2) ___: white, yellow, red ... It's like a (3) ___ here. You can ride a bike down the slopes. You can also fly (4) ___, or have a picnic by the (5) ___. Besides outdoor activities, visitors can try delicious fresh seafood at local restaurants. The best time to visit the Mui Ne Sand Dunes is early morning or late afternoon because the weather is cool and nice for taking photos. Remember to wear (6) ___ and bring water. It is truly a wonderful place for a family holiday.",
+   "keep": 1
+  },
+  {
+   "k": "V · Đọc điền từ · Câu 4",
+   "p": "Chỗ trống (4) là:",
+   "o": [
+    "kites",
+    "toys",
+    "flags",
+    "balloons"
+   ],
+   "a": 0,
+   "ex": "fly kites = thả diều.",
+   "ctx": "Mui Ne is a famous coastal town in Binh Thuan Province, and it is popular for its amazing (1) ___. The sand has different (2) ___: white, yellow, red ... It's like a (3) ___ here. You can ride a bike down the slopes. You can also fly (4) ___, or have a picnic by the (5) ___. Besides outdoor activities, visitors can try delicious fresh seafood at local restaurants. The best time to visit the Mui Ne Sand Dunes is early morning or late afternoon because the weather is cool and nice for taking photos. Remember to wear (6) ___ and bring water. It is truly a wonderful place for a family holiday.",
+   "keep": 1
+  },
+  {
+   "k": "V · Đọc điền từ · Câu 5",
+   "p": "Chỗ trống (5) là:",
+   "o": [
+    "waterfall",
+    "forest",
+    "beach",
+    "cave"
+   ],
+   "a": 2,
+   "ex": "have a picnic by the beach = dã ngoại bên bờ biển.",
+   "ctx": "Mui Ne is a famous coastal town in Binh Thuan Province, and it is popular for its amazing (1) ___. The sand has different (2) ___: white, yellow, red ... It's like a (3) ___ here. You can ride a bike down the slopes. You can also fly (4) ___, or have a picnic by the (5) ___. Besides outdoor activities, visitors can try delicious fresh seafood at local restaurants. The best time to visit the Mui Ne Sand Dunes is early morning or late afternoon because the weather is cool and nice for taking photos. Remember to wear (6) ___ and bring water. It is truly a wonderful place for a family holiday.",
+   "keep": 1
+  },
+  {
+   "k": "V · Đọc điền từ · Câu 6",
+   "p": "Chỗ trống (6) là:",
+   "o": [
+    "boots",
+    "raincoats",
+    "scissors",
+    "suncream"
+   ],
+   "a": 3,
+   "ex": "Đi đồi cát nắng → bôi kem chống nắng.",
+   "ctx": "Mui Ne is a famous coastal town in Binh Thuan Province, and it is popular for its amazing (1) ___. The sand has different (2) ___: white, yellow, red ... It's like a (3) ___ here. You can ride a bike down the slopes. You can also fly (4) ___, or have a picnic by the (5) ___. Besides outdoor activities, visitors can try delicious fresh seafood at local restaurants. The best time to visit the Mui Ne Sand Dunes is early morning or late afternoon because the weather is cool and nice for taking photos. Remember to wear (6) ___ and bring water. It is truly a wonderful place for a family holiday.",
+   "keep": 1
+  },
+  {
+   "k": "V · Đọc điền từ · Câu 7",
+   "p": "Chỗ trống (7) là:",
+   "o": [
+    "deserts",
+    "islands",
+    "forests",
+    "mountains"
+   ],
+   "a": 1,
+   "ex": "Vịnh Hạ Long có nhiều đảo và hang động.",
+   "ctx": "HA LONG BAY: Ha Long Bay is in Quang Ninh. It has many (7) ___ and caves. Tuan Chau, with its beautiful beaches, is a popular tourist attraction in Ha Long Bay. There you can enjoy great seafood. And you can join in exciting activities. Ha Long Bay is Viet Nam's best natural (8) ___.\nMUI NE: Mui Ne is popular (9) ___ its amazing landscapes. The sand has different colours: white, yellow, red ... It's like a (10) ___ here. You can ride a bike down the slopes. You can also fly kites, or have a picnic by the beach. The best time to (11) ___ the Mui Ne Sand Dunes is early morning or late afternoon. Remember to wear (12) ___ and bring water.",
+   "keep": 1
+  },
+  {
+   "k": "V · Đọc điền từ · Câu 8",
+   "p": "Chỗ trống (8) là:",
+   "o": [
+    "park",
+    "street",
+    "wonder",
+    "market"
+   ],
+   "a": 2,
+   "ex": "natural wonder = kỳ quan thiên nhiên.",
+   "ctx": "HA LONG BAY: Ha Long Bay is in Quang Ninh. It has many (7) ___ and caves. Tuan Chau, with its beautiful beaches, is a popular tourist attraction in Ha Long Bay. There you can enjoy great seafood. And you can join in exciting activities. Ha Long Bay is Viet Nam's best natural (8) ___.\nMUI NE: Mui Ne is popular (9) ___ its amazing landscapes. The sand has different colours: white, yellow, red ... It's like a (10) ___ here. You can ride a bike down the slopes. You can also fly kites, or have a picnic by the beach. The best time to (11) ___ the Mui Ne Sand Dunes is early morning or late afternoon. Remember to wear (12) ___ and bring water.",
+   "keep": 1
+  },
+  {
+   "k": "V · Đọc điền từ · Câu 9",
+   "p": "Chỗ trống (9) là:",
+   "o": [
+    "for",
+    "with",
+    "of",
+    "about"
+   ],
+   "a": 0,
+   "ex": "be popular for = nổi tiếng về.",
+   "ctx": "HA LONG BAY: Ha Long Bay is in Quang Ninh. It has many (7) ___ and caves. Tuan Chau, with its beautiful beaches, is a popular tourist attraction in Ha Long Bay. There you can enjoy great seafood. And you can join in exciting activities. Ha Long Bay is Viet Nam's best natural (8) ___.\nMUI NE: Mui Ne is popular (9) ___ its amazing landscapes. The sand has different colours: white, yellow, red ... It's like a (10) ___ here. You can ride a bike down the slopes. You can also fly kites, or have a picnic by the beach. The best time to (11) ___ the Mui Ne Sand Dunes is early morning or late afternoon. Remember to wear (12) ___ and bring water.",
+   "keep": 1
+  },
+  {
+   "k": "V · Đọc điền từ · Câu 10",
+   "p": "Chỗ trống (10) là:",
+   "o": [
+    "river",
+    "desert",
+    "mountain",
+    "beach"
+   ],
+   "a": 1,
+   "ex": "Cát nhiều màu → giống sa mạc.",
+   "ctx": "HA LONG BAY: Ha Long Bay is in Quang Ninh. It has many (7) ___ and caves. Tuan Chau, with its beautiful beaches, is a popular tourist attraction in Ha Long Bay. There you can enjoy great seafood. And you can join in exciting activities. Ha Long Bay is Viet Nam's best natural (8) ___.\nMUI NE: Mui Ne is popular (9) ___ its amazing landscapes. The sand has different colours: white, yellow, red ... It's like a (10) ___ here. You can ride a bike down the slopes. You can also fly kites, or have a picnic by the beach. The best time to (11) ___ the Mui Ne Sand Dunes is early morning or late afternoon. Remember to wear (12) ___ and bring water.",
+   "keep": 1
+  },
+  {
+   "k": "V · Đọc điền từ · Câu 11",
+   "p": "Chỗ trống (11) là:",
+   "o": [
+    "visit",
+    "celebrate",
+    "clean",
+    "plant"
+   ],
+   "a": 0,
+   "ex": "The best time to visit = thời điểm tốt nhất để tham quan.",
+   "ctx": "HA LONG BAY: Ha Long Bay is in Quang Ninh. It has many (7) ___ and caves. Tuan Chau, with its beautiful beaches, is a popular tourist attraction in Ha Long Bay. There you can enjoy great seafood. And you can join in exciting activities. Ha Long Bay is Viet Nam's best natural (8) ___.\nMUI NE: Mui Ne is popular (9) ___ its amazing landscapes. The sand has different colours: white, yellow, red ... It's like a (10) ___ here. You can ride a bike down the slopes. You can also fly kites, or have a picnic by the beach. The best time to (11) ___ the Mui Ne Sand Dunes is early morning or late afternoon. Remember to wear (12) ___ and bring water.",
+   "keep": 1
+  },
+  {
+   "k": "V · Đọc điền từ · Câu 12",
+   "p": "Chỗ trống (12) là:",
+   "o": [
+    "compass",
+    "suncream",
+    "plaster",
+    "scissors"
+   ],
+   "a": 1,
+   "ex": "Đi nắng → kem chống nắng.",
+   "ctx": "HA LONG BAY: Ha Long Bay is in Quang Ninh. It has many (7) ___ and caves. Tuan Chau, with its beautiful beaches, is a popular tourist attraction in Ha Long Bay. There you can enjoy great seafood. And you can join in exciting activities. Ha Long Bay is Viet Nam's best natural (8) ___.\nMUI NE: Mui Ne is popular (9) ___ its amazing landscapes. The sand has different colours: white, yellow, red ... It's like a (10) ___ here. You can ride a bike down the slopes. You can also fly kites, or have a picnic by the beach. The best time to (11) ___ the Mui Ne Sand Dunes is early morning or late afternoon. Remember to wear (12) ___ and bring water.",
+   "keep": 1
+  },
+  {
+   "k": "V · Đọc điền từ · Câu 13",
+   "p": "Chỗ trống (13) là:",
+   "o": [
+    "sweets",
+    "fireworks",
+    "flowers",
+    "balloons"
+   ],
+   "a": 1,
+   "ex": "Thắp sáng bầu trời lúc nửa đêm → pháo hoa.",
+   "ctx": "A. Russ – the USA: I often go to Times Square with my parents to welcome the New Year. When the clock strikes midnight, colourful (13) ___ light up the sky. Everybody (14) ___ and sings.\nB. Wu – China: On New Year's Day, we dress beautifully and go to our grandparents' houses. We (15) ___ them Happy New Year and they give us (16) ___. Then we go out and have a day full of fun.\nC. Mai – Viet Nam: I learn some customs about Tet from my parents. People give rice to wish for enough (17) ___ and buy salt to wish for good (18) ___. Dogs are lucky animals but cats are not. A cat's cry sounds like \"poor\" in Vietnamese.",
+   "keep": 1
+  },
+  {
+   "k": "V · Đọc điền từ · Câu 14",
+   "p": "Chỗ trống (14) là:",
+   "o": [
+    "breaks",
+    "cheers",
+    "fights",
+    "plants"
+   ],
+   "a": 1,
+   "ex": "cheers and sings = reo hò và ca hát.",
+   "ctx": "A. Russ – the USA: I often go to Times Square with my parents to welcome the New Year. When the clock strikes midnight, colourful (13) ___ light up the sky. Everybody (14) ___ and sings.\nB. Wu – China: On New Year's Day, we dress beautifully and go to our grandparents' houses. We (15) ___ them Happy New Year and they give us (16) ___. Then we go out and have a day full of fun.\nC. Mai – Viet Nam: I learn some customs about Tet from my parents. People give rice to wish for enough (17) ___ and buy salt to wish for good (18) ___. Dogs are lucky animals but cats are not. A cat's cry sounds like \"poor\" in Vietnamese.",
+   "keep": 1
+  },
+  {
+   "k": "V · Đọc điền từ · Câu 15",
+   "p": "Chỗ trống (15) là:",
+   "o": [
+    "visit",
+    "tell",
+    "wish",
+    "ask"
+   ],
+   "a": 2,
+   "ex": "wish someone Happy New Year = chúc ai năm mới vui vẻ.",
+   "ctx": "A. Russ – the USA: I often go to Times Square with my parents to welcome the New Year. When the clock strikes midnight, colourful (13) ___ light up the sky. Everybody (14) ___ and sings.\nB. Wu – China: On New Year's Day, we dress beautifully and go to our grandparents' houses. We (15) ___ them Happy New Year and they give us (16) ___. Then we go out and have a day full of fun.\nC. Mai – Viet Nam: I learn some customs about Tet from my parents. People give rice to wish for enough (17) ___ and buy salt to wish for good (18) ___. Dogs are lucky animals but cats are not. A cat's cry sounds like \"poor\" in Vietnamese.",
+   "keep": 1
+  },
+  {
+   "k": "V · Đọc điền từ · Câu 16",
+   "p": "Chỗ trống (16) là:",
+   "o": [
+    "sleeping bags",
+    "peach flowers",
+    "special food",
+    "lucky money"
+   ],
+   "a": 3,
+   "ex": "Ông bà cho cháu tiền lì xì.",
+   "ctx": "A. Russ – the USA: I often go to Times Square with my parents to welcome the New Year. When the clock strikes midnight, colourful (13) ___ light up the sky. Everybody (14) ___ and sings.\nB. Wu – China: On New Year's Day, we dress beautifully and go to our grandparents' houses. We (15) ___ them Happy New Year and they give us (16) ___. Then we go out and have a day full of fun.\nC. Mai – Viet Nam: I learn some customs about Tet from my parents. People give rice to wish for enough (17) ___ and buy salt to wish for good (18) ___. Dogs are lucky animals but cats are not. A cat's cry sounds like \"poor\" in Vietnamese.",
+   "keep": 1
+  },
+  {
+   "k": "V · Đọc điền từ · Câu 17",
+   "p": "Chỗ trống (17) là:",
+   "o": [
+    "rain",
+    "milk",
+    "water",
+    "food"
+   ],
+   "a": 3,
+   "ex": "Tặng gạo để cầu đủ ăn (enough food).",
+   "ctx": "A. Russ – the USA: I often go to Times Square with my parents to welcome the New Year. When the clock strikes midnight, colourful (13) ___ light up the sky. Everybody (14) ___ and sings.\nB. Wu – China: On New Year's Day, we dress beautifully and go to our grandparents' houses. We (15) ___ them Happy New Year and they give us (16) ___. Then we go out and have a day full of fun.\nC. Mai – Viet Nam: I learn some customs about Tet from my parents. People give rice to wish for enough (17) ___ and buy salt to wish for good (18) ___. Dogs are lucky animals but cats are not. A cat's cry sounds like \"poor\" in Vietnamese.",
+   "keep": 1
+  },
+  {
+   "k": "V · Đọc điền từ · Câu 18",
+   "p": "Chỗ trống (18) là:",
+   "o": [
+    "luck",
+    "fun",
+    "weather",
+    "time"
+   ],
+   "a": 0,
+   "ex": "Mua muối để cầu may mắn (good luck).",
+   "ctx": "A. Russ – the USA: I often go to Times Square with my parents to welcome the New Year. When the clock strikes midnight, colourful (13) ___ light up the sky. Everybody (14) ___ and sings.\nB. Wu – China: On New Year's Day, we dress beautifully and go to our grandparents' houses. We (15) ___ them Happy New Year and they give us (16) ___. Then we go out and have a day full of fun.\nC. Mai – Viet Nam: I learn some customs about Tet from my parents. People give rice to wish for enough (17) ___ and buy salt to wish for good (18) ___. Dogs are lucky animals but cats are not. A cat's cry sounds like \"poor\" in Vietnamese.",
+   "keep": 1
+  },
+  {
+   "k": "V · Đọc điền từ · Câu 19",
+   "p": "Chỗ trống (19) là:",
+   "o": [
+    "colors",
+    "shapes",
+    "waters",
+    "forests"
+   ],
+   "a": 1,
+   "ex": "different shapes and sizes = đủ hình dạng và kích thước.",
+   "ctx": "Ha Long Bay is a famous natural wonder in Viet Nam. It has thousands of limestone islands in different (19) ___ and sizes. Visitors can enjoy the amazing (20) ___ and take boat tours to visit beautiful (21) ___. There are also many sandy (22) ___ where tourists can swim and enjoy great (23) ___. Ha Long Bay is a popular tourist (24) ___ for both local and international visitors.",
+   "keep": 1
+  },
+  {
+   "k": "V · Đọc điền từ · Câu 20",
+   "p": "Chỗ trống (20) là:",
+   "o": [
+    "scenery",
+    "noise",
+    "traffic",
+    "weather"
+   ],
+   "a": 0,
+   "ex": "enjoy the amazing scenery = ngắm cảnh đẹp.",
+   "ctx": "Ha Long Bay is a famous natural wonder in Viet Nam. It has thousands of limestone islands in different (19) ___ and sizes. Visitors can enjoy the amazing (20) ___ and take boat tours to visit beautiful (21) ___. There are also many sandy (22) ___ where tourists can swim and enjoy great (23) ___. Ha Long Bay is a popular tourist (24) ___ for both local and international visitors.",
+   "keep": 1
+  },
+  {
+   "k": "V · Đọc điền từ · Câu 21",
+   "p": "Chỗ trống (21) là:",
+   "o": [
+    "streets",
+    "houses",
+    "caves",
+    "markets"
+   ],
+   "a": 2,
+   "ex": "Đi thuyền thăm hang động.",
+   "ctx": "Ha Long Bay is a famous natural wonder in Viet Nam. It has thousands of limestone islands in different (19) ___ and sizes. Visitors can enjoy the amazing (20) ___ and take boat tours to visit beautiful (21) ___. There are also many sandy (22) ___ where tourists can swim and enjoy great (23) ___. Ha Long Bay is a popular tourist (24) ___ for both local and international visitors.",
+   "keep": 1
+  },
+  {
+   "k": "V · Đọc điền từ · Câu 22",
+   "p": "Chỗ trống (22) là:",
+   "o": [
+    "beaches",
+    "mountains",
+    "deserts",
+    "rivers"
+   ],
+   "a": 0,
+   "ex": "sandy beaches = bãi biển cát.",
+   "ctx": "Ha Long Bay is a famous natural wonder in Viet Nam. It has thousands of limestone islands in different (19) ___ and sizes. Visitors can enjoy the amazing (20) ___ and take boat tours to visit beautiful (21) ___. There are also many sandy (22) ___ where tourists can swim and enjoy great (23) ___. Ha Long Bay is a popular tourist (24) ___ for both local and international visitors.",
+   "keep": 1
+  },
+  {
+   "k": "V · Đọc điền từ · Câu 23",
+   "p": "Chỗ trống (23) là:",
+   "o": [
+    "wishes",
+    "homework",
+    "clothes",
+    "seafood"
+   ],
+   "a": 3,
+   "ex": "enjoy great seafood = thưởng thức hải sản.",
+   "ctx": "Ha Long Bay is a famous natural wonder in Viet Nam. It has thousands of limestone islands in different (19) ___ and sizes. Visitors can enjoy the amazing (20) ___ and take boat tours to visit beautiful (21) ___. There are also many sandy (22) ___ where tourists can swim and enjoy great (23) ___. Ha Long Bay is a popular tourist (24) ___ for both local and international visitors.",
+   "keep": 1
+  },
+  {
+   "k": "V · Đọc điền từ · Câu 24",
+   "p": "Chỗ trống (24) là:",
+   "o": [
+    "attraction",
+    "station",
+    "cathedral",
+    "square"
+   ],
+   "a": 0,
+   "ex": "tourist attraction = điểm du lịch hấp dẫn.",
+   "ctx": "Ha Long Bay is a famous natural wonder in Viet Nam. It has thousands of limestone islands in different (19) ___ and sizes. Visitors can enjoy the amazing (20) ___ and take boat tours to visit beautiful (21) ___. There are also many sandy (22) ___ where tourists can swim and enjoy great (23) ___. Ha Long Bay is a popular tourist (24) ___ for both local and international visitors.",
+   "keep": 1
+  },
+  {
+   "k": "V · Đọc điền từ · Câu 25",
+   "p": "Chỗ trống (25) là:",
+   "o": [
+    "islands",
+    "deserts",
+    "forests",
+    "waterfalls"
+   ],
+   "a": 0,
+   "ex": "Vịnh Hạ Long có nhiều đảo và hang động.",
+   "ctx": "Ha Long Bay is in Quang Ninh. It has many (25) ___ and caves. Tuan Chau, with its beautiful beaches, is a popular tourist (26) ___ in Ha Long Bay. There you can enjoy great seafood. And you can join in exciting activities. Ha Long Bay is Viet Nam's best natural (27) ___.\nMui Ne is popular (28) ___ its amazing landscapes. The sand has different colours: white, yellow, red... It's like a (29) ___ here. You can ride a bike down the (30) ___. You can also fly kites, or have a picnic by the beach.",
+   "keep": 1
+  },
+  {
+   "k": "V · Đọc điền từ · Câu 26",
+   "p": "Chỗ trống (26) là:",
+   "o": [
+    "wonder",
+    "attraction",
+    "scenery",
+    "landscape"
+   ],
+   "a": 1,
+   "ex": "tourist attraction = điểm thu hút du khách.",
+   "ctx": "Ha Long Bay is in Quang Ninh. It has many (25) ___ and caves. Tuan Chau, with its beautiful beaches, is a popular tourist (26) ___ in Ha Long Bay. There you can enjoy great seafood. And you can join in exciting activities. Ha Long Bay is Viet Nam's best natural (27) ___.\nMui Ne is popular (28) ___ its amazing landscapes. The sand has different colours: white, yellow, red... It's like a (29) ___ here. You can ride a bike down the (30) ___. You can also fly kites, or have a picnic by the beach.",
+   "keep": 1
+  },
+  {
+   "k": "V · Đọc điền từ · Câu 27",
+   "p": "Chỗ trống (27) là:",
+   "o": [
+    "mountain",
+    "river",
+    "wonder",
+    "desert"
+   ],
+   "a": 2,
+   "ex": "natural wonder = kỳ quan thiên nhiên.",
+   "ctx": "Ha Long Bay is in Quang Ninh. It has many (25) ___ and caves. Tuan Chau, with its beautiful beaches, is a popular tourist (26) ___ in Ha Long Bay. There you can enjoy great seafood. And you can join in exciting activities. Ha Long Bay is Viet Nam's best natural (27) ___.\nMui Ne is popular (28) ___ its amazing landscapes. The sand has different colours: white, yellow, red... It's like a (29) ___ here. You can ride a bike down the (30) ___. You can also fly kites, or have a picnic by the beach.",
+   "keep": 1
+  },
+  {
+   "k": "V · Đọc điền từ · Câu 28",
+   "p": "Chỗ trống (28) là:",
+   "o": [
+    "at",
+    "with",
+    "of",
+    "for"
+   ],
+   "a": 3,
+   "ex": "be popular for = nổi tiếng về.",
+   "ctx": "Ha Long Bay is in Quang Ninh. It has many (25) ___ and caves. Tuan Chau, with its beautiful beaches, is a popular tourist (26) ___ in Ha Long Bay. There you can enjoy great seafood. And you can join in exciting activities. Ha Long Bay is Viet Nam's best natural (27) ___.\nMui Ne is popular (28) ___ its amazing landscapes. The sand has different colours: white, yellow, red... It's like a (29) ___ here. You can ride a bike down the (30) ___. You can also fly kites, or have a picnic by the beach.",
+   "keep": 1
+  },
+  {
+   "k": "V · Đọc điền từ · Câu 29",
+   "p": "Chỗ trống (29) là:",
+   "o": [
+    "desert",
+    "forest",
+    "cave",
+    "waterfall"
+   ],
+   "a": 0,
+   "ex": "Cát khắp nơi → giống sa mạc.",
+   "ctx": "Ha Long Bay is in Quang Ninh. It has many (25) ___ and caves. Tuan Chau, with its beautiful beaches, is a popular tourist (26) ___ in Ha Long Bay. There you can enjoy great seafood. And you can join in exciting activities. Ha Long Bay is Viet Nam's best natural (27) ___.\nMui Ne is popular (28) ___ its amazing landscapes. The sand has different colours: white, yellow, red... It's like a (29) ___ here. You can ride a bike down the (30) ___. You can also fly kites, or have a picnic by the beach.",
+   "keep": 1
+  },
+  {
+   "k": "V · Đọc điền từ · Câu 30",
+   "p": "Chỗ trống (30) là:",
+   "o": [
+    "slopes",
+    "beaches",
+    "rocks",
+    "waterfall"
+   ],
+   "a": 0,
+   "ex": "ride a bike down the slopes = đạp xe xuống dốc.",
+   "ctx": "Ha Long Bay is in Quang Ninh. It has many (25) ___ and caves. Tuan Chau, with its beautiful beaches, is a popular tourist (26) ___ in Ha Long Bay. There you can enjoy great seafood. And you can join in exciting activities. Ha Long Bay is Viet Nam's best natural (27) ___.\nMui Ne is popular (28) ___ its amazing landscapes. The sand has different colours: white, yellow, red... It's like a (29) ___ here. You can ride a bike down the (30) ___. You can also fly kites, or have a picnic by the beach.",
+   "keep": 1
+  },
+  {
+   "k": "VI · Đọc hiểu · Câu 1",
+   "p": "Where does Russ often go to welcome the New Year?",
+   "o": [
+    "his grandparents' house",
+    "Times Square",
+    "a firework festival",
+    "the city centre"
+   ],
+   "a": 1,
+   "ex": "Russ goes to Times Square with his parents.",
+   "ctx": "Children around the world welcome the New Year in many interesting ways. Russ lives in the USA. He often goes to Times Square with his parents to welcome the New Year. When the clock strikes midnight, colourful fireworks light up the sky, and everybody cheers and sings together. In China, Wu and his family celebrate New Year's Day by dressing beautifully and visiting their grandparents' houses. They wish their grandparents a Happy New Year and get lucky money. After that, they go out and have a day full of fun. In Viet Nam, Mai learns many traditional customs about Tet from her parents. Vietnamese people give rice to wish for enough food and buy salt to wish for good luck. They also believe that dogs are lucky animals, while cats are not because a cat's cry sounds like \"poor\" in Vietnamese.",
+   "keep": 1,
+   "say": "Where does Russ often go to welcome the New Year?"
+  },
+  {
+   "k": "VI · Đọc hiểu · Câu 2",
+   "p": "What happens when the clock strikes midnight in the USA?",
+   "o": [
+    "People dress beautifully and go out",
+    "Children get lucky money from their parents",
+    "Colourful fireworks light up the sky",
+    "People buy salt for good luck"
+   ],
+   "a": 2,
+   "ex": "When the clock strikes midnight, colourful fireworks light up the sky.",
+   "ctx": "Children around the world welcome the New Year in many interesting ways. Russ lives in the USA. He often goes to Times Square with his parents to welcome the New Year. When the clock strikes midnight, colourful fireworks light up the sky, and everybody cheers and sings together. In China, Wu and his family celebrate New Year's Day by dressing beautifully and visiting their grandparents' houses. They wish their grandparents a Happy New Year and get lucky money. After that, they go out and have a day full of fun. In Viet Nam, Mai learns many traditional customs about Tet from her parents. Vietnamese people give rice to wish for enough food and buy salt to wish for good luck. They also believe that dogs are lucky animals, while cats are not because a cat's cry sounds like \"poor\" in Vietnamese.",
+   "keep": 1,
+   "say": "What happens when the clock strikes midnight in the USA?"
+  },
+  {
+   "k": "VI · Đọc hiểu · Câu 3",
+   "p": "Who does Wu visit on New Year's Day?",
+   "o": [
+    "His teachers",
+    "His classmates",
+    "His neighbours",
+    "His grandparents"
+   ],
+   "a": 3,
+   "ex": "Wu visits his grandparents' houses.",
+   "ctx": "Children around the world welcome the New Year in many interesting ways. Russ lives in the USA. He often goes to Times Square with his parents to welcome the New Year. When the clock strikes midnight, colourful fireworks light up the sky, and everybody cheers and sings together. In China, Wu and his family celebrate New Year's Day by dressing beautifully and visiting their grandparents' houses. They wish their grandparents a Happy New Year and get lucky money. After that, they go out and have a day full of fun. In Viet Nam, Mai learns many traditional customs about Tet from her parents. Vietnamese people give rice to wish for enough food and buy salt to wish for good luck. They also believe that dogs are lucky animals, while cats are not because a cat's cry sounds like \"poor\" in Vietnamese.",
+   "keep": 1,
+   "say": "Who does Wu visit on New Year's Day?"
+  },
+  {
+   "k": "VI · Đọc hiểu · Câu 4",
+   "p": "Why do Vietnamese people buy salt at Tet?",
+   "o": [
+    "To wish for good luck",
+    "To wish for enough food",
+    "To give to their grandparents",
+    "To welcome lucky animals"
+   ],
+   "a": 0,
+   "ex": "buy salt to wish for good luck.",
+   "ctx": "Children around the world welcome the New Year in many interesting ways. Russ lives in the USA. He often goes to Times Square with his parents to welcome the New Year. When the clock strikes midnight, colourful fireworks light up the sky, and everybody cheers and sings together. In China, Wu and his family celebrate New Year's Day by dressing beautifully and visiting their grandparents' houses. They wish their grandparents a Happy New Year and get lucky money. After that, they go out and have a day full of fun. In Viet Nam, Mai learns many traditional customs about Tet from her parents. Vietnamese people give rice to wish for enough food and buy salt to wish for good luck. They also believe that dogs are lucky animals, while cats are not because a cat's cry sounds like \"poor\" in Vietnamese.",
+   "keep": 1,
+   "say": "Why do Vietnamese people buy salt at Tet?"
+  },
+  {
+   "k": "VI · Đọc hiểu · Đúng/Sai · Câu 5",
+   "p": "Russ visits Times Square with his parents.",
+   "o": [
+    "Đúng (True)",
+    "Sai (False)"
+   ],
+   "a": 0,
+   "ex": "Bài đọc: I often go to Times Square with my parents.",
+   "ctx": "A. Russ – the USA: I often go to Times Square with my parents to welcome the New Year. When the clock strikes midnight, colourful fireworks light up the sky. Everybody cheers and sings.\nB. Wu – China: On New Year's Day, we dress beautifully and go to our grandparents' houses. We wish them Happy New Year and they give us lucky money. Then we go out and have a day full of fun.\nC. Mai – Viet Nam: I learn some customs about Tet from my parents. People give rice to wish for enough food and buy salt to wish for good luck. Dogs are lucky animals but cats are not. A cat's cry sounds like \"poor\" in Vietnamese.",
+   "keep": 1,
+   "say": "Russ visits Times Square with his parents."
+  },
+  {
+   "k": "VI · Đọc hiểu · Đúng/Sai · Câu 6",
+   "p": "Wu gets lucky money from his parents.",
+   "o": [
+    "Đúng (True)",
+    "Sai (False)"
+   ],
+   "a": 1,
+   "ex": "Sai: Wu nhận lì xì từ ông bà (grandparents), không phải bố mẹ.",
+   "ctx": "A. Russ – the USA: I often go to Times Square with my parents to welcome the New Year. When the clock strikes midnight, colourful fireworks light up the sky. Everybody cheers and sings.\nB. Wu – China: On New Year's Day, we dress beautifully and go to our grandparents' houses. We wish them Happy New Year and they give us lucky money. Then we go out and have a day full of fun.\nC. Mai – Viet Nam: I learn some customs about Tet from my parents. People give rice to wish for enough food and buy salt to wish for good luck. Dogs are lucky animals but cats are not. A cat's cry sounds like \"poor\" in Vietnamese.",
+   "keep": 1,
+   "say": "Wu gets lucky money from his parents."
+  },
+  {
+   "k": "VI · Đọc hiểu · Đúng/Sai · Câu 7",
+   "p": "Vietnamese people buy salt for enough food.",
+   "o": [
+    "Đúng (True)",
+    "Sai (False)"
+   ],
+   "a": 1,
+   "ex": "Sai: mua muối để cầu may mắn (good luck); tặng gạo mới là cầu đủ ăn.",
+   "ctx": "A. Russ – the USA: I often go to Times Square with my parents to welcome the New Year. When the clock strikes midnight, colourful fireworks light up the sky. Everybody cheers and sings.\nB. Wu – China: On New Year's Day, we dress beautifully and go to our grandparents' houses. We wish them Happy New Year and they give us lucky money. Then we go out and have a day full of fun.\nC. Mai – Viet Nam: I learn some customs about Tet from my parents. People give rice to wish for enough food and buy salt to wish for good luck. Dogs are lucky animals but cats are not. A cat's cry sounds like \"poor\" in Vietnamese.",
+   "keep": 1,
+   "say": "Vietnamese people buy salt for enough food."
+  },
+  {
+   "k": "VI · Đọc hiểu · Đúng/Sai · Câu 8",
+   "p": "Dogs are lucky animals in Viet Nam.",
+   "o": [
+    "Đúng (True)",
+    "Sai (False)"
+   ],
+   "a": 0,
+   "ex": "Bài đọc: Dogs are lucky animals.",
+   "ctx": "A. Russ – the USA: I often go to Times Square with my parents to welcome the New Year. When the clock strikes midnight, colourful fireworks light up the sky. Everybody cheers and sings.\nB. Wu – China: On New Year's Day, we dress beautifully and go to our grandparents' houses. We wish them Happy New Year and they give us lucky money. Then we go out and have a day full of fun.\nC. Mai – Viet Nam: I learn some customs about Tet from my parents. People give rice to wish for enough food and buy salt to wish for good luck. Dogs are lucky animals but cats are not. A cat's cry sounds like \"poor\" in Vietnamese.",
+   "keep": 1,
+   "say": "Dogs are lucky animals in Viet Nam."
+  },
+  {
+   "k": "VI · Đọc hiểu · Câu 9",
+   "p": "Visitors to Ha Long Bay can enjoy great ___.",
+   "o": [
+    "seafood",
+    "beaches",
+    "activities",
+    "caves"
+   ],
+   "a": 0,
+   "ex": "Bài đọc: There you can enjoy great seafood.",
+   "ctx": "HA LONG BAY: Ha Long Bay is in Quang Ninh. It has many islands and caves. Tuan Chau, with its beautiful beaches, is a popular tourist attraction in Ha Long Bay. There you can enjoy great seafood. And you can join in exciting activities. Ha Long Bay is Viet Nam's best natural wonder.\nMUI NE: Mui Ne is popular for its amazing landscapes. The sand has different colours: white, yellow, red ... It's like a desert here. You can ride a bike down the slopes. You can also fly kites, or have a picnic by the beach. The best time to visit the Mui Ne Sand Dunes is early morning or late afternoon. Remember to wear suncream and bring water.",
+   "say": "Visitors to Ha Long Bay can enjoy great seafood."
+  },
+  {
+   "k": "VI · Đọc hiểu · Câu 10",
+   "p": "Ha Long Bay is the best ___ in Viet Nam.",
+   "o": [
+    "natural wonder",
+    "tourist attraction",
+    "sand dune",
+    "island"
+   ],
+   "a": 0,
+   "ex": "Bài đọc: Viet Nam's best natural wonder.",
+   "ctx": "HA LONG BAY: Ha Long Bay is in Quang Ninh. It has many islands and caves. Tuan Chau, with its beautiful beaches, is a popular tourist attraction in Ha Long Bay. There you can enjoy great seafood. And you can join in exciting activities. Ha Long Bay is Viet Nam's best natural wonder.\nMUI NE: Mui Ne is popular for its amazing landscapes. The sand has different colours: white, yellow, red ... It's like a desert here. You can ride a bike down the slopes. You can also fly kites, or have a picnic by the beach. The best time to visit the Mui Ne Sand Dunes is early morning or late afternoon. Remember to wear suncream and bring water.",
+   "say": "Ha Long Bay is the best natural wonder in Viet Nam."
+  },
+  {
+   "k": "VI · Đọc hiểu · Câu 11",
+   "p": "With sand of different colours, Mui Ne feels like a ___.",
+   "o": [
+    "desert",
+    "beach",
+    "slope",
+    "landscape"
+   ],
+   "a": 0,
+   "ex": "Bài đọc: It's like a desert here.",
+   "ctx": "HA LONG BAY: Ha Long Bay is in Quang Ninh. It has many islands and caves. Tuan Chau, with its beautiful beaches, is a popular tourist attraction in Ha Long Bay. There you can enjoy great seafood. And you can join in exciting activities. Ha Long Bay is Viet Nam's best natural wonder.\nMUI NE: Mui Ne is popular for its amazing landscapes. The sand has different colours: white, yellow, red ... It's like a desert here. You can ride a bike down the slopes. You can also fly kites, or have a picnic by the beach. The best time to visit the Mui Ne Sand Dunes is early morning or late afternoon. Remember to wear suncream and bring water.",
+   "say": "With sand of different colours, Mui Ne feels like a desert."
+  },
+  {
+   "k": "VI · Đọc hiểu · Câu 12",
+   "p": "Before visiting the dunes, remember to wear ___ to protect your skin.",
+   "o": [
+    "suncream",
+    "water",
+    "kites",
+    "hats"
+   ],
+   "a": 0,
+   "ex": "Bài đọc: Remember to wear suncream.",
+   "ctx": "HA LONG BAY: Ha Long Bay is in Quang Ninh. It has many islands and caves. Tuan Chau, with its beautiful beaches, is a popular tourist attraction in Ha Long Bay. There you can enjoy great seafood. And you can join in exciting activities. Ha Long Bay is Viet Nam's best natural wonder.\nMUI NE: Mui Ne is popular for its amazing landscapes. The sand has different colours: white, yellow, red ... It's like a desert here. You can ride a bike down the slopes. You can also fly kites, or have a picnic by the beach. The best time to visit the Mui Ne Sand Dunes is early morning or late afternoon. Remember to wear suncream and bring water.",
+   "say": "Before visiting the dunes, remember to wear suncream to protect your skin."
+  },
+  {
+   "k": "VI · Đọc hiểu · Câu 13",
+   "p": "What is the most important holiday in Viet Nam?",
+   "o": [
+    "Halloween",
+    "Christmas",
+    "Mid-Autumn Festival",
+    "Tet"
+   ],
+   "a": 3,
+   "ex": "Tet is the most important holiday in Viet Nam.",
+   "ctx": "Tet is the most important holiday in Viet Nam. Before Tet, people clean and decorate their houses. They buy peach flowers or apricot flowers. On New Year's Eve, families gather together for a special dinner and watch colorful fireworks light up the sky. During Tet, children dress beautifully and receive lucky money in red envelopes from their elders. People also visit relatives and friends to wish them a happy new year.",
+   "keep": 1,
+   "say": "What is the most important holiday in Viet Nam?"
+  },
+  {
+   "k": "VI · Đọc hiểu · Câu 14",
+   "p": "What do families do on New Year's Eve?",
+   "o": [
+    "Gather for dinner and watch fireworks",
+    "Go camping in the forest",
+    "Go to school",
+    "Buy sleeping bags"
+   ],
+   "a": 0,
+   "ex": "Families gather for a special dinner and watch fireworks.",
+   "ctx": "Tet is the most important holiday in Viet Nam. Before Tet, people clean and decorate their houses. They buy peach flowers or apricot flowers. On New Year's Eve, families gather together for a special dinner and watch colorful fireworks light up the sky. During Tet, children dress beautifully and receive lucky money in red envelopes from their elders. People also visit relatives and friends to wish them a happy new year.",
+   "keep": 1,
+   "say": "What do families do on New Year's Eve?"
+  },
+  {
+   "k": "VI · Đọc hiểu · Câu 15",
+   "p": "Children receive lucky money in ___ envelopes during Tet.",
+   "o": [
+    "blue",
+    "green",
+    "red",
+    "yellow"
+   ],
+   "a": 2,
+   "ex": "lucky money in red envelopes.",
+   "ctx": "Tet is the most important holiday in Viet Nam. Before Tet, people clean and decorate their houses. They buy peach flowers or apricot flowers. On New Year's Eve, families gather together for a special dinner and watch colorful fireworks light up the sky. During Tet, children dress beautifully and receive lucky money in red envelopes from their elders. People also visit relatives and friends to wish them a happy new year.",
+   "keep": 1,
+   "say": "Children receive lucky money in red envelopes during Tet."
+  },
+  {
+   "k": "VI · Đọc hiểu · Câu 16",
+   "p": "Why do people visit their relatives and friends during Tet?",
+   "o": [
+    "To wish them a happy new year",
+    "To buy new furniture",
+    "To study for exams",
+    "To play computer games"
+   ],
+   "a": 0,
+   "ex": "to wish them a happy new year.",
+   "ctx": "Tet is the most important holiday in Viet Nam. Before Tet, people clean and decorate their houses. They buy peach flowers or apricot flowers. On New Year's Eve, families gather together for a special dinner and watch colorful fireworks light up the sky. During Tet, children dress beautifully and receive lucky money in red envelopes from their elders. People also visit relatives and friends to wish them a happy new year.",
+   "keep": 1,
+   "say": "Why do people visit their relatives and friends during Tet?"
+  },
+  {
+   "k": "VI · Đọc hiểu · Câu 17",
+   "p": "Where does Russ often go to welcome the New Year?",
+   "o": [
+    "To his grandparents' house",
+    "To Times Square",
+    "To the beach",
+    "To a pagoda"
+   ],
+   "a": 1,
+   "ex": "Russ: I often go to Times Square.",
+   "ctx": "A. Russ – the USA: I often go to Times Square with my parents to welcome the New Year. When the clock strikes midnight, colourful fireworks light up the sky. Everybody cheers and sings.\nB. Wu – China: On New Year's Day, we dress beautifully and go to our grandparents' houses. We wish them Happy New Year and they give us lucky money. Then we go out and have a day full of fun.\nC. Mai – Viet Nam: I learn some customs about Tet from my parents. People give rice to wish for enough food and buy salt to wish for good luck. Dogs are lucky animals but cats are not. A cat's cry sounds like \"poor\" in Vietnamese.",
+   "keep": 1,
+   "say": "Where does Russ often go to welcome the New Year?"
+  },
+  {
+   "k": "VI · Đọc hiểu · Câu 18",
+   "p": "What do Wu's grandparents give the children on New Year's Day?",
+   "o": [
+    "Rice",
+    "Salt",
+    "Fireworks",
+    "Lucky money"
+   ],
+   "a": 3,
+   "ex": "they give us lucky money.",
+   "ctx": "A. Russ – the USA: I often go to Times Square with my parents to welcome the New Year. When the clock strikes midnight, colourful fireworks light up the sky. Everybody cheers and sings.\nB. Wu – China: On New Year's Day, we dress beautifully and go to our grandparents' houses. We wish them Happy New Year and they give us lucky money. Then we go out and have a day full of fun.\nC. Mai – Viet Nam: I learn some customs about Tet from my parents. People give rice to wish for enough food and buy salt to wish for good luck. Dogs are lucky animals but cats are not. A cat's cry sounds like \"poor\" in Vietnamese.",
+   "keep": 1,
+   "say": "What do Wu's grandparents give the children on New Year's Day?"
+  },
+  {
+   "k": "VI · Đọc hiểu · Câu 19",
+   "p": "According to Mai, people buy salt to wish for ___.",
+   "o": [
+    "good luck",
+    "enough food",
+    "lucky money",
+    "a day full of fun"
+   ],
+   "a": 0,
+   "ex": "buy salt to wish for good luck.",
+   "ctx": "A. Russ – the USA: I often go to Times Square with my parents to welcome the New Year. When the clock strikes midnight, colourful fireworks light up the sky. Everybody cheers and sings.\nB. Wu – China: On New Year's Day, we dress beautifully and go to our grandparents' houses. We wish them Happy New Year and they give us lucky money. Then we go out and have a day full of fun.\nC. Mai – Viet Nam: I learn some customs about Tet from my parents. People give rice to wish for enough food and buy salt to wish for good luck. Dogs are lucky animals but cats are not. A cat's cry sounds like \"poor\" in Vietnamese.",
+   "keep": 1,
+   "say": "According to Mai, people buy salt to wish for good luck."
+  },
+  {
+   "k": "VI · Đọc hiểu · Câu 20",
+   "p": "According to Mai, which animals are lucky?",
+   "o": [
+    "Cats",
+    "Fish",
+    "Dogs",
+    "Birds"
+   ],
+   "a": 2,
+   "ex": "Dogs are lucky animals.",
+   "ctx": "A. Russ – the USA: I often go to Times Square with my parents to welcome the New Year. When the clock strikes midnight, colourful fireworks light up the sky. Everybody cheers and sings.\nB. Wu – China: On New Year's Day, we dress beautifully and go to our grandparents' houses. We wish them Happy New Year and they give us lucky money. Then we go out and have a day full of fun.\nC. Mai – Viet Nam: I learn some customs about Tet from my parents. People give rice to wish for enough food and buy salt to wish for good luck. Dogs are lucky animals but cats are not. A cat's cry sounds like \"poor\" in Vietnamese.",
+   "keep": 1,
+   "say": "According to Mai, which animals are lucky?"
+  },
+  {
+   "k": "VII · Dạng đúng của từ · Câu 1",
+   "p": "Living in the countryside is more ___ than living in a city. (peace)",
+   "o": [
+    "peaceful",
+    "peace",
+    "peacefully",
+    "peacefulness"
+   ],
+   "a": 0,
+   "ex": "more + tính từ: peaceful.",
+   "say": "Living in the countryside is more peaceful than living in a city."
+  },
+  {
+   "k": "VII · Dạng đúng của từ · Câu 2",
+   "p": "Ha Long Bay is one of the most famous ___ wonders of Viet Nam. (nature)",
+   "o": [
+    "natural",
+    "nature",
+    "naturally",
+    "naturalist"
+   ],
+   "a": 0,
+   "ex": "Trước danh từ wonders cần tính từ: natural.",
+   "say": "Ha Long Bay is one of the most famous natural wonders of Viet Nam."
+  },
+  {
+   "k": "VII · Dạng đúng của từ · Câu 3",
+   "p": "Mui Ne is a ___ place for a family holiday because of its amazing landscapes. (wonder)",
+   "o": [
+    "wonderful",
+    "wonder",
+    "wonderfully",
+    "wondered"
+   ],
+   "a": 0,
+   "ex": "a + tính từ + danh từ: wonderful place.",
+   "say": "Mui Ne is a wonderful place for a family holiday because of its amazing landscapes."
+  },
+  {
+   "k": "VII · Dạng đúng của từ · Câu 4",
+   "p": "On New Year's Eve, ___ fireworks light up the sky with many colors. (color)",
+   "o": [
+    "colorful",
+    "color",
+    "colorfully",
+    "colors"
+   ],
+   "a": 0,
+   "ex": "Trước danh từ fireworks cần tính từ: colorful.",
+   "say": "On New Year's Eve, colorful fireworks light up the sky with many colors."
+  },
+  {
+   "k": "VII · Dạng đúng của từ · Câu 5",
+   "p": "Go straight, and then take the second ___ on the left. (turn)",
+   "o": [
+    "turning",
+    "turn",
+    "turned",
+    "turns"
+   ],
+   "a": 0,
+   "ex": "the second turning = chỗ rẽ thứ hai.",
+   "say": "Go straight, and then take the second turning on the left."
+  },
+  {
+   "k": "VII · Dạng đúng của từ · Câu 6",
+   "p": "We need a ___ bag when we go camping overnight. (sleep)",
+   "o": [
+    "sleeping",
+    "sleep",
+    "sleepy",
+    "slept"
+   ],
+   "a": 0,
+   "ex": "sleeping bag = túi ngủ.",
+   "say": "We need a sleeping bag when we go camping overnight."
+  },
+  {
+   "k": "VII · Dạng đúng của từ · Câu 7",
+   "p": "Tet is a special time for many family ___ in Viet Nam. (gather)",
+   "o": [
+    "gatherings",
+    "gather",
+    "gathered",
+    "gathers"
+   ],
+   "a": 0,
+   "ex": "family gatherings = những buổi sum họp gia đình (danh từ số nhiều sau many).",
+   "say": "Tet is a special time for many family gatherings in Viet Nam."
+  },
+  {
+   "k": "VII · Dạng đúng của từ · Câu 8",
+   "p": "Wait. Are we ___? Let me look at the map. (lose)",
+   "o": [
+    "lost",
+    "lose",
+    "losing",
+    "loses"
+   ],
+   "a": 0,
+   "ex": "be lost = bị lạc.",
+   "say": "Wait. Are we lost? Let me look at the map."
+  },
+  {
+   "k": "VII · Dạng đúng của từ · Câu 9",
+   "p": "Grandparents usually give children ___ money in red envelopes. (luck)",
+   "o": [
+    "lucky",
+    "luck",
+    "luckily",
+    "unlucky"
+   ],
+   "a": 0,
+   "ex": "lucky money = tiền lì xì.",
+   "say": "Grandparents usually give children lucky money in red envelopes."
+  },
+  {
+   "k": "VII · Dạng đúng của từ · Câu 10",
+   "p": "In Khang's neighbourhood, there are many modern ___ and offices. (build)",
+   "o": [
+    "buildings",
+    "build",
+    "builder",
+    "built"
+   ],
+   "a": 0,
+   "ex": "many + danh từ số nhiều: buildings.",
+   "say": "In Khang's neighbourhood, there are many modern buildings and offices."
+  },
+  {
+   "k": "VII · Dạng đúng của từ · Câu 11",
+   "p": "Hoi An is a ___ old town with colourful lanterns at night. (charm)",
+   "o": [
+    "charming",
+    "charm",
+    "charmed",
+    "charmingly"
+   ],
+   "a": 0,
+   "ex": "a + tính từ: charming = duyên dáng, quyến rũ.",
+   "say": "Hoi An is a charming old town with colourful lanterns at night."
+  },
+  {
+   "k": "VII · Dạng đúng của từ · Câu 12",
+   "p": "On the second day of Tet, we usually go to visit our ___. (relate)",
+   "o": [
+    "relatives",
+    "relate",
+    "relation",
+    "related"
+   ],
+   "a": 0,
+   "ex": "our + danh từ chỉ người: relatives = họ hàng.",
+   "say": "On the second day of Tet, we usually go to visit our relatives."
+  },
+  {
+   "k": "VII · Dạng đúng của từ · Câu 13",
+   "p": "A ___ bag is very useful when you go camping overnight. (sleep)",
+   "o": [
+    "sleeping",
+    "sleep",
+    "sleepy",
+    "slept"
+   ],
+   "a": 0,
+   "ex": "sleeping bag = túi ngủ.",
+   "say": "A sleeping bag is very useful when you go camping overnight."
+  },
+  {
+   "k": "VII · Dạng đúng của từ · Câu 14",
+   "p": "Ha Long Bay is one of the most famous ___ wonders of Viet Nam. (nature)",
+   "o": [
+    "natural",
+    "nature",
+    "naturally",
+    "naturalist"
+   ],
+   "a": 0,
+   "ex": "Trước danh từ wonders cần tính từ: natural.",
+   "say": "Ha Long Bay is one of the most famous natural wonders of Viet Nam."
+  },
+  {
+   "k": "VII · Dạng đúng của từ · Câu 15",
+   "p": "The people in my neighbourhood are very helpful and ___. (friend)",
+   "o": [
+    "friendly",
+    "friend",
+    "friendship",
+    "friends"
+   ],
+   "a": 0,
+   "ex": "and nối hai tính từ: helpful and friendly.",
+   "say": "The people in my neighbourhood are very helpful and friendly."
+  },
+  {
+   "k": "VII · Dạng đúng của từ · Câu 16",
+   "p": "On New Year's Eve, ___ fireworks light up the sky with many colors. (color)",
+   "o": [
+    "colorful",
+    "color",
+    "colorfully",
+    "colors"
+   ],
+   "a": 0,
+   "ex": "Trước danh từ fireworks cần tính từ: colorful.",
+   "say": "On New Year's Eve, colorful fireworks light up the sky with many colors."
+  },
+  {
+   "k": "VII · Dạng đúng của từ · Câu 17",
+   "p": "My city is very ___. (noise)",
+   "o": [
+    "noisy",
+    "noise",
+    "noisily",
+    "noises"
+   ],
+   "a": 0,
+   "ex": "very + tính từ: noisy.",
+   "say": "My city is very noisy."
+  },
+  {
+   "k": "VII · Dạng đúng của từ · Câu 18",
+   "p": "Today I'm going to talk about some ___ wonders of Viet Nam. (nature)",
+   "o": [
+    "natural",
+    "nature",
+    "naturally",
+    "naturalist"
+   ],
+   "a": 0,
+   "ex": "Trước danh từ wonders cần tính từ: natural.",
+   "say": "Today I'm going to talk about some natural wonders of Viet Nam."
+  },
+  {
+   "k": "VII · Dạng đúng của từ · Câu 19",
+   "p": "People do a lot of ___ before Tet. (shop)",
+   "o": [
+    "shopping",
+    "shop",
+    "shops",
+    "shopper"
+   ],
+   "a": 0,
+   "ex": "do the shopping / a lot of shopping = mua sắm.",
+   "say": "People do a lot of shopping before Tet."
+  },
+  {
+   "k": "VII · Dạng đúng của từ · Câu 20",
+   "p": "There are many modern ___ in Ho Chi Minh City. (build)",
+   "o": [
+    "buildings",
+    "build",
+    "builder",
+    "built"
+   ],
+   "a": 0,
+   "ex": "many + danh từ số nhiều: buildings.",
+   "say": "There are many modern buildings in Ho Chi Minh City."
+  },
+  {
+   "k": "VIII · Sắp xếp câu · Câu 1",
+   "p": "Chọn câu sắp xếp đúng: Life in the countryside / more peaceful / is / life in a big city / than",
+   "o": [
+    "Life in the countryside is more peaceful than life in a big city.",
+    "Life in a big city is more peaceful Life in the countryside than.",
+    "Is more peaceful life in a big city than Life in the countryside.",
+    "Life in a big city more peaceful Life in the countryside than is."
+   ],
+   "a": 0,
+   "ex": "Life in the countryside is more peaceful than life in a big city.",
+   "say": "Life in the countryside is more peaceful than life in a big city."
+  },
+  {
+   "k": "VIII · Sắp xếp câu · Câu 2",
+   "p": "Chọn câu sắp xếp đúng: You / should / your parents / clean the house / help / before Tet",
+   "o": [
+    "You should help your parents clean the house before Tet.",
+    "Help You your parents before Tet should clean the house.",
+    "Before Tet You clean the house your parents help should.",
+    "Before Tet help should You your parents clean the house."
+   ],
+   "a": 0,
+   "ex": "You should help your parents clean the house before Tet.",
+   "say": "You should help your parents clean the house before Tet."
+  },
+  {
+   "k": "VIII · Sắp xếp câu · Câu 3",
+   "p": "Chọn câu sắp xếp đúng: Children / and / wear new clothes / get lucky money / at Tet",
+   "o": [
+    "Children wear new clothes and get lucky money at Tet.",
+    "And Children at Tet get lucky money wear new clothes.",
+    "At Tet get lucky money Children wear new clothes and.",
+    "Children get lucky money wear new clothes and at Tet."
+   ],
+   "a": 0,
+   "ex": "Children wear new clothes and get lucky money at Tet.",
+   "say": "Children wear new clothes and get lucky money at Tet."
+  },
+  {
+   "k": "VIII · Sắp xếp câu · Câu 4",
+   "p": "Chọn câu sắp xếp đúng: How many / in / are there / natural wonders / Viet Nam",
+   "o": [
+    "How many natural wonders are there in Viet Nam?",
+    "Viet Nam How many are there in natural wonders?",
+    "How many natural wonders Viet Nam in are there?",
+    "In How many natural wonders Viet Nam are there?"
+   ],
+   "a": 0,
+   "ex": "How many natural wonders are there in Viet Nam?",
+   "say": "How many natural wonders are there in Viet Nam?"
+  },
+  {
+   "k": "VIII · Sắp xếp câu · Câu 5",
+   "p": "Chọn câu sắp xếp đúng: Can you / to / the way / tell us / Tan Ky House",
+   "o": [
+    "Can you tell us the way to Tan Ky House?",
+    "The way tell us Tan Ky House to Can you?",
+    "Can you Tan Ky House tell us to the way?",
+    "Tell us Can you the way Tan Ky House to?"
+   ],
+   "a": 0,
+   "ex": "Can you tell us the way to Tan Ky House?",
+   "say": "Can you tell us the way to Tan Ky House?"
+  },
+  {
+   "k": "VIII · Sắp xếp câu · Câu 6",
+   "p": "Chọn câu sắp xếp đúng: Ha Long Bay / thousands of / has / small islands / big and",
+   "o": [
+    "Ha Long Bay has thousands of big and small islands.",
+    "Thousands of has small islands Ha Long Bay big and.",
+    "Big and thousands of small islands has Ha Long Bay.",
+    "Ha Long Bay thousands of big and small islands has."
+   ],
+   "a": 0,
+   "ex": "Ha Long Bay has thousands of big and small islands.",
+   "say": "Ha Long Bay has thousands of big and small islands."
+  },
+  {
+   "k": "VIII · Sắp xếp câu · Câu 7",
+   "p": "Chọn câu sắp xếp đúng: Our guide / a high / shows us / a waterfall / mountain and",
+   "o": [
+    "Our guide shows us a high mountain and a waterfall.",
+    "Our guide a waterfall mountain and a high shows us.",
+    "Mountain and shows us a waterfall a high Our guide.",
+    "A high shows us mountain and a waterfall Our guide."
+   ],
+   "a": 0,
+   "ex": "Our guide shows us a high mountain and a waterfall.",
+   "say": "Our guide shows us a high mountain and a waterfall."
+  },
+  {
+   "k": "VIII · Sắp xếp câu · Câu 8",
+   "p": "Chọn câu sắp xếp đúng: In Viet Nam, / celebrate Tet / we / or February / in January",
+   "o": [
+    "In Viet Nam, we celebrate Tet in January or February.",
+    "In Viet Nam, we celebrate Tet or February in January.",
+    "In January we celebrate Tet or February In Viet Nam,.",
+    "We celebrate Tet in January In Viet Nam, or February."
+   ],
+   "a": 0,
+   "ex": "In Viet Nam, we celebrate Tet in January or February.",
+   "say": "In Viet Nam, we celebrate Tet in January or February."
+  },
+  {
+   "k": "VIII · Sắp xếp câu · Câu 9",
+   "p": "Chọn câu sắp xếp đúng: My village / fantastic place / is a / friendly people / with very",
+   "o": [
+    "My village is a fantastic place with very friendly people.",
+    "Fantastic place My village is a with very friendly people.",
+    "Fantastic place friendly people is a with very My village.",
+    "Friendly people fantastic place My village with very is a."
+   ],
+   "a": 0,
+   "ex": "My village is a fantastic place with very friendly people.",
+   "say": "My village is a fantastic place with very friendly people."
+  },
+  {
+   "k": "VIII · Sắp xếp câu · Câu 10",
+   "p": "Chọn câu sắp xếp đúng: There are / pretty places / lots of / my village / to see in",
+   "o": [
+    "There are lots of pretty places to see in my village.",
+    "There are lots of pretty places my village to see in.",
+    "There are pretty places lots of to see in my village.",
+    "There are pretty places to see in my village lots of."
+   ],
+   "a": 0,
+   "ex": "There are lots of pretty places to see in my village.",
+   "say": "There are lots of pretty places to see in my village."
+  },
+  {
+   "k": "VIII · Sắp xếp câu · Câu 11",
+   "p": "Chọn câu sắp xếp đúng: At Tet, we / houses with / decorate our / flowers / peach",
+   "o": [
+    "At Tet, we decorate our houses with peach flowers.",
+    "At Tet, we peach decorate our houses with flowers.",
+    "At Tet, we houses with peach decorate our flowers.",
+    "Houses with At Tet, we flowers peach decorate our."
+   ],
+   "a": 0,
+   "ex": "At Tet, we decorate our houses with peach flowers.",
+   "say": "At Tet, we decorate our houses with peach flowers."
+  },
+  {
+   "k": "VIII · Sắp xếp câu · Câu 12",
+   "p": "Chọn câu sắp xếp đúng: Spring is / our Tet / coming and / coming too / holiday is",
+   "o": [
+    "Spring is coming and our Tet holiday is coming too.",
+    "Spring is our Tet coming and coming too holiday is.",
+    "Holiday is Spring is our Tet coming too coming and.",
+    "Coming too our Tet holiday is Spring is coming and."
+   ],
+   "a": 0,
+   "ex": "Spring is coming and our Tet holiday is coming too.",
+   "say": "Spring is coming and our Tet holiday is coming too."
+  },
+  {
+   "k": "VIII · Sắp xếp câu · Câu 13",
+   "p": "Chọn câu sắp xếp đúng: Living in a city / more expensive / is / living in the countryside / than",
+   "o": [
+    "Living in a city is more expensive than living in the countryside.",
+    "Living in the countryside is than more expensive Living in a city.",
+    "Living in the countryside Living in a city more expensive than is.",
+    "Is Living in a city living in the countryside than more expensive."
+   ],
+   "a": 0,
+   "ex": "Living in a city is more expensive than living in the countryside.",
+   "say": "Living in a city is more expensive than living in the countryside."
+  },
+  {
+   "k": "VIII · Sắp xếp câu · Câu 14",
+   "p": "Chọn câu sắp xếp đúng: You / must / some suncream / before going to the beach / put on",
+   "o": [
+    "You must put on some suncream before going to the beach.",
+    "Some suncream must You put on before going to the beach.",
+    "Before going to the beach some suncream put on You must.",
+    "You before going to the beach some suncream put on must."
+   ],
+   "a": 0,
+   "ex": "You must put on some suncream before going to the beach.",
+   "say": "You must put on some suncream before going to the beach."
+  },
+  {
+   "k": "VIII · Sắp xếp câu · Câu 15",
+   "p": "Chọn câu sắp xếp đúng: We / and / decorate them / with flowers / clean our homes",
+   "o": [
+    "We clean our homes and decorate them with flowers.",
+    "Clean our homes with flowers decorate them We and.",
+    "With flowers and decorate them clean our homes We.",
+    "And clean our homes decorate them We with flowers."
+   ],
+   "a": 0,
+   "ex": "We clean our homes and decorate them with flowers.",
+   "say": "We clean our homes and decorate them with flowers."
+  },
+  {
+   "k": "VIII · Sắp xếp câu · Câu 16",
+   "p": "Chọn câu sắp xếp đúng: Take / the second turning / to get to / the art gallery / on your left",
+   "o": [
+    "Take the second turning on your left to get to the art gallery.",
+    "The art gallery Take to get to the second turning on your left.",
+    "Take on your left the art gallery to get to the second turning.",
+    "The second turning on your left to get to Take the art gallery."
+   ],
+   "a": 0,
+   "ex": "Take the second turning on your left to get to the art gallery.",
+   "say": "Take the second turning on your left to get to the art gallery."
+  },
+  {
+   "k": "VIII · Sắp xếp câu · Câu 17",
+   "p": "Chọn câu sắp xếp đúng: the way / Can you / Tan Ky House / tell us / to",
+   "o": [
+    "Can you tell us the way to Tan Ky House?",
+    "The way Tan Ky House to tell us Can you?",
+    "To the way Can you Tan Ky House tell us?",
+    "The way tell us Can you to Tan Ky House?"
+   ],
+   "a": 0,
+   "ex": "Can you tell us the way to Tan Ky House?",
+   "say": "Can you tell us the way to Tan Ky House?"
+  },
+  {
+   "k": "VIII · Sắp xếp câu · Câu 18",
+   "p": "Chọn câu sắp xếp đúng: when you / is very useful / A sleeping bag / overnight / go camping",
+   "o": [
+    "A sleeping bag is very useful when you go camping overnight.",
+    "Overnight is very useful A sleeping bag go camping when you.",
+    "When you overnight is very useful go camping A sleeping bag.",
+    "Is very useful go camping when you A sleeping bag overnight."
+   ],
+   "a": 0,
+   "ex": "A sleeping bag is very useful when you go camping overnight.",
+   "say": "A sleeping bag is very useful when you go camping overnight."
+  },
+  {
+   "k": "VIII · Sắp xếp câu · Câu 19",
+   "p": "Chọn câu sắp xếp đúng: is that / about Tet / children get / Another good thing / lucky money",
+   "o": [
+    "Another good thing about Tet is that children get lucky money.",
+    "Another good thing is that children get lucky money about Tet.",
+    "Another good thing is that lucky money children get about Tet.",
+    "Lucky money Another good thing children get about Tet is that."
+   ],
+   "a": 0,
+   "ex": "Another good thing about Tet is that children get lucky money.",
+   "say": "Another good thing about Tet is that children get lucky money."
+  },
+  {
+   "k": "VIII · Sắp xếp câu · Câu 20",
+   "p": "Chọn câu sắp xếp đúng: to clean / help / Children should / their houses / their parents",
+   "o": [
+    "Children should help their parents to clean their houses.",
+    "Help their parents their houses to clean Children should.",
+    "To clean Children should their parents help their houses.",
+    "Children should their houses their parents help to clean."
+   ],
+   "a": 0,
+   "ex": "Children should help their parents to clean their houses.",
+   "say": "Children should help their parents to clean their houses."
+  },
+  {
+   "k": "IX · Trả lời câu hỏi · Câu 1",
+   "p": "Is your neighbourhood convenient?",
+   "o": [
+    "Yes, it is.",
+    "Yes, it does.",
+    "Yes, I am.",
+    "Yes, there is."
+   ],
+   "a": 0,
+   "ex": "Is + it…? → Yes, it is.",
+   "say": "Is your neighbourhood convenient?"
+  },
+  {
+   "k": "IX · Trả lời câu hỏi · Câu 2",
+   "p": "What do you do at Tet?",
+   "o": [
+    "I visit my relatives and get lucky money.",
+    "I visits my relatives.",
+    "Yes, I do.",
+    "It's on your left."
+   ],
+   "a": 0,
+   "ex": "What do you do…? → I + động từ nguyên mẫu.",
+   "say": "What do you do at Tet?"
+  },
+  {
+   "k": "IX · Trả lời câu hỏi · Câu 3",
+   "p": "Is there a cathedral in your neighbourhood?",
+   "o": [
+    "No, there isn't.",
+    "No, there not.",
+    "No, I don't.",
+    "No, there aren't."
+   ],
+   "a": 0,
+   "ex": "Is there…? → Yes, there is. / No, there isn't.",
+   "say": "Is there a cathedral in your neighbourhood?"
+  },
+  {
+   "k": "IX · Trả lời câu hỏi · Câu 4",
+   "p": "What do you do at Tet?",
+   "o": [
+    "I decorate my house with peach flowers.",
+    "I decorates my house with peach flowers.",
+    "Yes, I am.",
+    "Turn left at the corner."
+   ],
+   "a": 0,
+   "ex": "Chủ ngữ I → động từ không thêm s.",
+   "say": "What do you do at Tet?"
+  },
+  {
+   "k": "IX · Trả lời câu hỏi · Câu 5",
+   "p": "Is Ha Long Bay famous for its beautiful islands?",
+   "o": [
+    "Yes, it is.",
+    "Yes, it does.",
+    "Yes, they are.",
+    "Yes, there is."
+   ],
+   "a": 0,
+   "ex": "Ha Long Bay = it → Yes, it is.",
+   "say": "Is Ha Long Bay famous for its beautiful islands?"
+  },
+  {
+   "k": "IX · Trả lời câu hỏi · Câu 6",
+   "p": "When is Tet in Viet Nam?",
+   "o": [
+    "It's in January or February.",
+    "It's in Times Square.",
+    "It's lucky money.",
+    "It's on your right."
+   ],
+   "a": 0,
+   "ex": "When hỏi thời gian → It's in January or February.",
+   "say": "When is Tet in Viet Nam?"
+  },
+  {
+   "k": "IX · Trả lời câu hỏi · Câu 7",
+   "p": "Is there a square in your neighbourhood?",
+   "o": [
+    "Yes, there is.",
+    "Yes, there are.",
+    "Yes, it does.",
+    "Yes, I am."
+   ],
+   "a": 0,
+   "ex": "Is there…? → Yes, there is.",
+   "say": "Is there a square in your neighbourhood?"
+  },
+  {
+   "k": "IX · Trả lời câu hỏi · Câu 8",
+   "p": "What do you like about your neighbourhood?",
+   "o": [
+    "I like its friendly people.",
+    "I likes its friendly people.",
+    "Yes, I like.",
+    "It's on the left."
+   ],
+   "a": 0,
+   "ex": "What do you like…? → I like…",
+   "say": "What do you like about your neighbourhood?"
+  },
+  {
+   "k": "IX · Trả lời câu hỏi · Câu 9",
+   "p": "Should we play games all night?",
+   "o": [
+    "No, we shouldn't.",
+    "No, we don't should.",
+    "No, we mustn't to.",
+    "Yes, we shouldn't."
+   ],
+   "a": 0,
+   "ex": "Should we…? → Yes, we should. / No, we shouldn't.",
+   "say": "Should we play games all night?"
+  },
+  {
+   "k": "IX · Trả lời câu hỏi · Câu 10",
+   "p": "What do you like about your neighbourhood?",
+   "o": [
+    "The streets are quiet and clean.",
+    "The streets is quiet and clean.",
+    "Yes, it is.",
+    "Go straight ahead."
+   ],
+   "a": 0,
+   "ex": "streets số nhiều → are.",
+   "say": "What do you like about your neighbourhood?"
+  },
+  {
+   "k": "X · Viết lại câu · Câu 1",
+   "p": "Life in the countryside is quieter than life in a city.\n→ Life in a city is ___",
+   "o": [
+    "noisier than life in the countryside.",
+    "quieter than life in the countryside.",
+    "noisier than life in a city.",
+    "noisy than life in the countryside."
+   ],
+   "a": 0,
+   "ex": "Đổi chủ ngữ thì đổi tính từ ngược nghĩa: quieter → noisier."
+  },
+  {
+   "k": "X · Viết lại câu · Câu 2",
+   "p": "Breaking things during Tet is not a good idea for people.\n→ People shouldn't ___",
+   "o": [
+    "break things during Tet.",
+    "breaking things during Tet.",
+    "to break things during Tet.",
+    "broke things during Tet."
+   ],
+   "a": 0,
+   "ex": "shouldn't + động từ nguyên mẫu."
+  },
+  {
+   "k": "X · Viết lại câu · Câu 3",
+   "p": "My neighbourhood is quieter than your neighbourhood.\n→ Your neighbourhood is ___",
+   "o": [
+    "noisier than my neighbourhood.",
+    "quieter than my neighbourhood.",
+    "noisier than your neighbourhood.",
+    "noisy than my neighbourhood."
+   ],
+   "a": 0,
+   "ex": "Đảo chủ ngữ → đổi tính từ ngược nghĩa: noisier."
+  },
+  {
+   "k": "X · Viết lại câu · Câu 4",
+   "p": "Keeping quiet in the library is a good idea.\n→ You should ___",
+   "o": [
+    "keep quiet in the library.",
+    "keeping quiet in the library.",
+    "to keep quiet in the library.",
+    "make noise in the library."
+   ],
+   "a": 0,
+   "ex": "should + động từ nguyên mẫu."
+  },
+  {
+   "k": "X · Viết lại câu · Câu 5",
+   "p": "A house in the countryside is normally cheaper than a house in a city.\n→ A house in a city ___",
+   "o": [
+    "is normally more expensive than a house in the countryside.",
+    "is normally cheaper than a house in the countryside.",
+    "normally more expensive than a house in the countryside.",
+    "is normally expensiver than a house in the countryside."
+   ],
+   "a": 0,
+   "ex": "cheaper ↔ more expensive (expensive là tính từ dài)."
+  },
+  {
+   "k": "X · Viết lại câu · Câu 6",
+   "p": "It is a bad idea to eat or drink in the library.\n→ You should ___",
+   "o": [
+    "not eat or drink in the library.",
+    "eat or drink in the library.",
+    "not to eat or drink in the library.",
+    "eating or drinking in the library."
+   ],
+   "a": 0,
+   "ex": "should not + động từ nguyên mẫu."
+  },
+  {
+   "k": "X · Viết lại câu · Câu 7",
+   "p": "A house in the countryside is normally cheaper than a house in a city.\n→ A house in a city is ___",
+   "o": [
+    "more expensive than a house in the countryside.",
+    "cheaper than a house in the countryside.",
+    "more expensive than a house in a city.",
+    "expensiver than a house in the countryside."
+   ],
+   "a": 0,
+   "ex": "cheaper ↔ more expensive."
+  },
+  {
+   "k": "X · Viết lại câu · Câu 8",
+   "p": "Eating lots of sweets is not a good idea for children.\n→ Children shouldn't ___",
+   "o": [
+    "eat lots of sweets.",
+    "eating lots of sweets.",
+    "to eat lots of sweets.",
+    "ate lots of sweets."
+   ],
+   "a": 0,
+   "ex": "shouldn't + động từ nguyên mẫu."
+  },
+  {
+   "k": "X · Viết lại câu · Câu 9",
+   "p": "The square in Hoi An is smaller than the square in Ha Noi.\n→ The square in Ha Noi ___",
+   "o": [
+    "is bigger than the square in Hoi An.",
+    "is smaller than the square in Hoi An.",
+    "bigger than the square in Hoi An.",
+    "is more big than the square in Hoi An."
+   ],
+   "a": 0,
+   "ex": "smaller ↔ bigger; big → bigger (gấp đôi g)."
+  },
+  {
+   "k": "X · Viết lại câu · Câu 10",
+   "p": "It is a bad idea for children to break things.\n→ Children should ___",
+   "o": [
+    "not break things.",
+    "break things.",
+    "not to break things.",
+    "not breaking things."
+   ],
+   "a": 0,
+   "ex": "should not + động từ nguyên mẫu."
+  }
+ ]
+}
