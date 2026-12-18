@@ -174,9 +174,9 @@ h3.sec{font:800 22px "Baloo 2",sans-serif;margin:24px 0 10px}
 .fill{height:100%;width:0;background:linear-gradient(90deg,var(--pencil) 0 calc(100% - 14px),#f4a259 calc(100% - 14px));border-radius:8px;transition:width .35s}
 .count{font-weight:800;white-space:nowrap;font-size:15px}
 .kind{display:inline-block;font-size:14px;font-weight:800;color:var(--margin);margin:0 0 6px}
-.ctx{background:var(--btn);border-radius:12px;padding:12px 14px;margin:0 0 12px;font-size:16px;box-shadow:inset 4px 0 0 var(--pencil)}
+.ctx{white-space:pre-line;background:var(--btn);border-radius:12px;padding:12px 14px;margin:0 0 12px;font-size:16px;box-shadow:inset 4px 0 0 var(--pencil)}
 .qrow{display:flex;gap:10px;align-items:flex-start;margin:0 0 18px}
-.big{font-size:clamp(23px,4.2vw,32px);line-height:1.2;margin:0;font-weight:800;flex:1;text-wrap:balance}
+.big{white-space:pre-line;font-size:clamp(23px,4.2vw,32px);line-height:1.2;margin:0;font-weight:800;flex:1;text-wrap:balance}
 .say{flex:none;width:48px;height:48px;border-radius:50%;border:0;background:var(--pencil);color:#3a2a00;font-size:20px}
 .opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
 .opt{display:flex;align-items:center;gap:12px;text-align:left;border:0;border-radius:14px;padding:12px 14px;min-height:64px;background:var(--btn);box-shadow:inset 0 0 0 2px var(--line);font-size:20px;font-weight:600;line-height:1.2;transition:transform .12s}
@@ -301,7 +301,7 @@ s:[['What do you do at break time?','I play chess.','I like blue.','Yes, I do.',
 ['Do you like playing chess?','Yes, I do.','Yes, I like.','Yes, she does.','Yes, it is.','“Do you …?” → “Yes, I do.”'],
 ['I ___ table tennis at break time.','play','plays','playing','am play','“I” → “play” (không thêm s).']]}
 ];
-const CAT={num:'số đếm',body:'bộ phận cơ thể',hob:'sở thích',place:'nơi trong trường',thing:'đồ dùng học tập',col:'màu sắc',sport:'môn thể thao / trò chơi'};
+const CAT={num:'số đếm',body:'bộ phận cơ thể',hob:'sở thích',place:'nơi trong trường',thing:'đồ dùng học tập',col:'màu sắc',sport:'môn thể thao / trò chơi',nature:'cảnh quan thiên nhiên',travel:'đồ dùng khi đi du lịch, cắm trại',city:'địa điểm trong thành phố'};
 const IPA0={number:'/ˈnʌmbə(r)/',one:'/wʌn/',two:'/tuː/',three:'/θriː/',four:'/fɔː(r)/',five:'/faɪv/',six:'/sɪks/',seven:'/ˈsevn/',eight:'/eɪt/',nine:'/naɪn/',ten:'/ten/',
 hello:'/həˈləʊ/',goodbye:'/ˌɡʊdˈbaɪ/',fine:'/faɪn/','thank you':'/ˈθæŋk juː/',
 my:'/maɪ/',your:'/jɔː(r)/',his:'/hɪz/',her:'/hɜː(r)/',our:'/ˈaʊə(r)/',name:'/neɪm/',what:'/wɒt/',how:'/haʊ/',
@@ -393,7 +393,7 @@ function show(v){['learn','setup','quiz','result','import','export'].forEach(x=>
 function start(list){Q=list.map(finalize);i=0;ans=[];show('quiz');render()}
 function newQuiz(){let pool=[];sel.forEach(id=>{if(id==='ex')pool.push(...EX);else pool.push(...buildUnit(+id.slice(1)))});pool=shuf(pool);start(cnt?pool.slice(0,cnt):pool)}
 let mode='mix';
-function ordQuiz(){mode='ord';start(EX.map(q=>({...q,fix:q.fix||q.a!==0?1:0})))}
+function ordQuiz(){mode='ord';start(EX.map(q=>({...q,fix:q.fix?1:q.keep!==undefined?q.keep:(q.a!==0?1:0)})))}
 $('startBtn').onclick=()=>{mode='mix';newQuiz()};$('ordBtn').onclick=ordQuiz;
 function render(){const q=Q[i];$('fill').style.width=(i/Q.length*100)+'%';$('count').textContent='Câu '+(i+1)+'/'+Q.length;
   $('kind').textContent=q.k;$('ctx').classList.toggle('hide',!q.ctx);$('ctx').textContent=q.ctx||'';
@@ -560,7 +560,7 @@ const SCHEMA_B=`{"exLabel":"Bài tập trong đề","ex":[{"k":"Ex 1 · Tìm t�
 const RULES=`Bạn soạn dữ liệu cho app ôn tập tiếng Anh tiểu học ở Việt Nam. Chỉ trả về JSON hợp lệ, không có chữ nào khác.`;
 function promptA(t){return RULES+`
 Từ tài liệu dưới đây, liệt kê theo từng Unit/bài (giữ tên Unit và chủ đề như trong tài liệu; nếu tài liệu không chia unit thì tự nhóm theo chủ đề):
-- "v": mọi từ vựng: [từ tiếng Anh, nghĩa tiếng Việt ngắn, nhóm, phiên âm IPA giọng Anh-Anh có dấu /.../]. "nhóm" chỉ là một trong: num (số đếm), body (bộ phận cơ thể), hob (sở thích/hoạt động dạng V-ing), place (nơi trong trường/nhà), thing (đồ dùng học tập), col (màu sắc), sport (môn thể thao/trò chơi), hoặc "" nếu không thuộc nhóm nào. Nếu tài liệu không có bảng từ vựng, hãy rút từ vựng chính xuất hiện trong đề.
+- "v": mọi từ vựng: [từ tiếng Anh, nghĩa tiếng Việt ngắn, nhóm, phiên âm IPA giọng Anh-Anh có dấu /.../]. "nhóm" chỉ là một trong: num (số đếm), body (bộ phận cơ thể), hob (sở thích/hoạt động dạng V-ing), place (nơi trong trường/nhà), thing (đồ dùng học tập), col (màu sắc), sport (môn thể thao/trò chơi), nature (cảnh quan thiên nhiên: đảo, hang, núi…), travel (đồ dùng du lịch/cắm trại), city (địa điểm trong thành phố), hoặc "" nếu không thuộc nhóm nào. Nếu tài liệu không có bảng từ vựng, hãy rút từ vựng chính xuất hiện trong đề.
 - "s": 4–6 câu trắc nghiệm về mẫu câu của unit: [câu hỏi (dùng ___ cho chỗ trống), đáp án đúng, 3 đáp án sai hợp lý, giải thích tiếng Việt]. Đáp án đúng luôn ở vị trí thứ 2.
 - "st": các mẫu câu trong tài liệu: [câu tiếng Anh, nghĩa tiếng Việt].
 Định dạng: ${SCHEMA_A}
@@ -568,7 +568,7 @@ TÀI LIỆU:
 ${t}`}
 function promptB(t){return RULES+`
 Chuyển MỌI bài tập trong tài liệu dưới đây thành câu trắc nghiệm, giữ đúng thứ tự. Tự giải thật cẩn thận, kiểm tra lại từng đáp án.
-- "k": "Ex số · tên dạng bài" ngắn bằng tiếng Việt. "p": câu hỏi (chỗ trống ghi ___). "o": 2–4 lựa chọn (Đúng/Sai thì dùng ["Đúng (True)","Sai (False)"]). "a": chỉ số (từ 0) của đáp án đúng. "ex": giải thích ngắn tiếng Việt cho học sinh. "ctx": đoạn văn đọc hiểu nếu câu cần (lặp lại cho mỗi câu của bài đó), còn lại để "".
+- "k": "Ex số · tên dạng bài" ngắn bằng tiếng Việt. "p": câu hỏi (chỗ trống ghi ___). "o": 2–4 lựa chọn (Đúng/Sai thì dùng ["Đúng (True)","Sai (False)"]). "a": chỉ số (từ 0) của đáp án đúng. "ex": giải thích ngắn tiếng Việt cho học sinh. "keep": 1 nếu câu trong đề đã có sẵn các lựa chọn A/B/C/D (giữ đúng thứ tự như đề), 0 nếu bạn tự tạo lựa chọn. "ctx": đoạn văn đọc hiểu nếu câu cần (lặp lại cho mỗi câu của bài đó), còn lại để "".
 - Bài sắp xếp chữ cái: p là các chữ cái cách nhau bởi " – ", o là 4 từ. Bài nối: mỗi vế trái thành một câu, lựa chọn lấy từ vế phải. Bài điền từ theo khung: lựa chọn lấy từ khung. Bài tự trả lời về bản thân: đổi thành chọn câu trả lời đúng ngữ pháp, 4 lựa chọn. Bài nghe/ghi âm không có nội dung chữ thì bỏ qua.
 - "exLabel": tên ngắn cho phần bài tập.
 Định dạng: ${SCHEMA_B}
@@ -582,8 +582,8 @@ function clean(A,B,title){const CATS=new Set(Object.keys(CAT));
     s:(Array.isArray(u.s)?u.s:[]).filter(r=>Array.isArray(r)&&r.length>=5&&r.slice(0,5).every(str)).map(r=>r.slice(0,6).map(str)),
     st:(Array.isArray(u.st)?u.st:[]).filter(r=>Array.isArray(r)&&str(r[0])).map(r=>[str(r[0]),str(r[1])])})).filter(u=>u.v.length||u.s.length);
   const ex=(Array.isArray(B&&B.ex)?B.ex:[]).map(q=>{const o=(Array.isArray(q.o)?q.o:[]).map(str).filter(Boolean).slice(0,4);const a=+q.a;const p=str(q.p);
-    if(!p||o.length<2||!(a>=0&&a<o.length))return null;const r={k:str(q.k)||'Bài tập',p,o,a,ex:str(q.ex)};if(str(q.ctx))r.ctx=str(q.ctx).slice(0,1500);
-    if(o.length===2&&/^Đúng/.test(o[0]))r.fix=1;
+    if(!p||o.length<2||!(a>=0&&a<o.length))return null;const r={k:str(q.k)||'Bài tập',p,o,a,ex:str(q.ex)};if(typeof q.ctx==='string'&&q.ctx.trim())r.ctx=q.ctx.trim().slice(0,3000);
+    if(o.length===2&&/^Đúng/.test(o[0]))r.fix=1;if(q.keep===1||q.keep===true)r.keep=1;else if(q.keep===0||q.keep===false)r.keep=0;
     if(p.includes('___')&&ascii(o[a])&&ascii(p))r.say=p.replace(/_{3,}/,o[a]);else if(ascii(p)&&!/–/.test(p))r.say=p;else if(ascii(o[a])&&o[a].length>2)r.say=o[a];return r}).filter(Boolean);
   return {title,units,ex,exLabel:str(B&&B.exLabel)||'Bài tập trong đề'}}
 let busy=false;
